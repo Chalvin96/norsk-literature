@@ -1,7 +1,7 @@
 ---
 slug: "gutten-og-hasselnottene"
 title: "Gutten og hasselnøttene"
-cefr_level: "A2"
+cefr_level: "A1"
 group: "moderne_fabler"
 is_ready: true
 language: "nb"
@@ -9,16 +9,16 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "ae330dc41fae4613b2c43b5fc38237249e5abf0f0bacb4a8e1091e1b2f92e30b"
+content_sha256: "ace97fba063a0baef95bd227fdc929faff3669a90b7957d9a264ab74fb5937b6"
 audio_url: "https://media.umebocchi.my.id/audio/stories/gutten-og-hasselnottene/7223c21cd0c68ce2380a06913443c79a.mp3"
 sentence_timings: [["s-4015cff2a172", 451, 4067], ["s-49b16e4fb521", 4097, 6271], ["s-f8c62db2a11a", 6291, 11200], ["s-be725e12e99c", 12602, 17713], ["s-e434db0f3037", 17753, 21000], ["s-2446da6c9083", 22081, 27895], ["s-c11e7c0b7631", 27925, 30080], ["s-331589120054", 31193, 34000]]
 sentence_spans: [["s-4015cff2a172", 0, 58], ["s-49b16e4fb521", 59, 99], ["s-f8c62db2a11a", 100, 189], ["s-be725e12e99c", 191, 278], ["s-e434db0f3037", 279, 353], ["s-2446da6c9083", 355, 434], ["s-c11e7c0b7631", 435, 461], ["s-331589120054", 463, 500]]
 ---
 
-En gutt stakk hånden ned i en krukke full av hasselnøtter. Han tok så mange som han klarte å holde. Men da han prøvde å trekke hånden opp, kom den ikke gjennom den smale åpningen i krukken.
+En gutt stakk hånden ned i en krukke med nøtter. Han tok så mange nøtter han klarte. Men da han skulle ta hånden opp, satt den fast. Åpningen var for smal.
 
-Gutten ville ikke gi slipp på hasselnøttene, men han klarte heller ikke å få hånden ut. Da brast han i gråt og klaget bittert over at det ikke gikk som han ville.
+Gutten ville ikke slippe nøttene. Men han fikk ikke hånden ut. Til slutt begynte han å gråte.
 
-En person som sto i nærheten, sa til ham: «Vær fornøyd med halvparten så mange. Da får du lett hånden ut.»
+En mann sto ved siden av ham. Han sa: «Ta bare halvparten av nøttene. Da får du lett hånden ut.»
 
-Ikke prøv å gjøre for mye på én gang.
+Ikke prøv å ta for mye på én gang.
