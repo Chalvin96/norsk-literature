@@ -9,20 +9,20 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "f52c4bd80d10df235d746c7b6d8761a7ad27e0924f91d1f46132729ab8ed4e8c"
-audio_url: "https://media.umebocchi.my.id/audio/stories/fuglefangeren-rapphona-og-hanen/225836a3dd1a030f89f994122af64a5d.mp3"
-sentence_timings: [["s-7dd261ac1022", 481, 4605], ["s-1d56f6c91cb4", 4665, 6948], ["s-82ade51e526a", 6988, 11213], ["s-f4a2f6b9de41", 11243, 14217], ["s-3c98435f24b9", 14257, 17000], ["s-91de80e451df", 18401, 24190], ["s-969ce1a44c0a", 24210, 26774], ["s-efc5fdce4abc", 26794, 30560], ["s-0890265d5387", 31541, 34145], ["s-4e7ab5aed238", 34375, 37491], ["s-380a23194545", 37531, 40015], ["s-fbdf14a2a8fe", 40045, 43000], ["s-5b0569c3b73e", 44251, 48450], ["s-bfbe98431319", 48480, 50995], ["s-de4c23505aae", 51035, 53319], ["s-012547bb0f3a", 54581, 58009], ["s-5721b4c6427a", 58029, 60695], ["s-6407bc9829e8", 60715, 63080], ["s-062bb77cc52b", 64347, 65840]]
-sentence_spans: [["s-7dd261ac1022", 0, 57], ["s-1d56f6c91cb4", 58, 85], ["s-82ade51e526a", 86, 144], ["s-f4a2f6b9de41", 145, 190], ["s-3c98435f24b9", 191, 247], ["s-91de80e451df", 249, 344], ["s-969ce1a44c0a", 345, 373], ["s-efc5fdce4abc", 374, 438], ["s-0890265d5387", 440, 474], ["s-4e7ab5aed238", 475, 512], ["s-380a23194545", 513, 549], ["s-fbdf14a2a8fe", 550, 610], ["s-5b0569c3b73e", 612, 667], ["s-bfbe98431319", 668, 713], ["s-de4c23505aae", 714, 772], ["s-012547bb0f3a", 774, 818], ["s-5721b4c6427a", 819, 867], ["s-6407bc9829e8", 868, 904], ["s-062bb77cc52b", 906, 928]]
+content_sha256: "b86e0a08fa6f2a47d9eb6654965f8fec163d1024aae55a5a680dd34f77c42a3e"
+audio_url: "https://media.umebocchi.my.id/audio/stories/fuglefangeren-rapphona-og-hanen/5e766e1c89e932f5d44b1d03879fc4c7.mp3"
+sentence_timings: [["s-b299767e5406", 370, 4426], ["s-2827f0f3bba2", 4586, 6809], ["s-149b76945846", 6849, 10533], ["s-4c8b5dc701bd", 10563, 15840], ["s-3d991d880598", 17091, 23411], ["s-e56fb9895ac1", 23431, 25835], ["s-efc5fdce4abc", 25875, 29200], ["s-0890265d5387", 30251, 32605], ["s-28bfb5cb34bc", 32805, 38195], ["s-2bc0d0ad2340", 38235, 41080], ["s-5b0569c3b73e", 42151, 45047], ["s-bfbe98431319", 45067, 47613], ["s-ed2a8c759217", 47633, 49777], ["s-012547bb0f3a", 52823, 56070], ["s-5e84a8740f03", 56090, 58355], ["s-5b11194749ff", 58395, 60400], ["s-062bb77cc52b", 61667, 63160]]
+sentence_spans: [["s-b299767e5406", 0, 68], ["s-2827f0f3bba2", 69, 98], ["s-149b76945846", 99, 152], ["s-4c8b5dc701bd", 153, 252], ["s-3d991d880598", 254, 343], ["s-e56fb9895ac1", 344, 371], ["s-efc5fdce4abc", 372, 436], ["s-0890265d5387", 438, 472], ["s-28bfb5cb34bc", 473, 544], ["s-2bc0d0ad2340", 545, 602], ["s-5b0569c3b73e", 604, 659], ["s-bfbe98431319", 660, 705], ["s-ed2a8c759217", 706, 759], ["s-012547bb0f3a", 761, 805], ["s-5e84a8740f03", 806, 848], ["s-5b11194749ff", 849, 885], ["s-062bb77cc52b", 887, 909]]
 ---
 
-En fuglefanger skulle sette seg og spise et måltid urter. Da kom en venn uventet inn. Fuglefella var helt tom, for mannen hadde ikke fanget noe. Derfor måtte han drepe ei spraglete rapphøne. Han hadde temmet henne for å lokke til seg andre fugler.
+En fuglefanger skulle sette seg ned for å spise et måltid med urter. Da kom en venn uventet innom. Fella var helt tom, for mannen hadde ikke fanget noe. Derfor måtte han drepe ei spraglete rapphøne som han hadde temmet for å lokke til seg andre fugler.
 
-Fuglen ba inderlig for livet sitt: «Hva skal du gjøre uten meg neste gang du setter ut garnene? Hvem skal kvitre deg i søvn? Hvem skal lokke til seg fugleflokken som svarer på ropene mine?»
+Fuglen ba inderlig for livet sitt: «Hva gjør du uten meg neste gang du setter ut garnene? Hvem skal synge deg i søvn? Hvem skal lokke til seg fugleflokken som svarer på ropene mine?»
 
-Fuglefangeren sparte livet hennes. I stedet valgte han en fin, ung hane. Hanen hadde akkurat begynt å få kam. Men fra vaglepinnen protesterte hanen med en ynkelig stemme:
+Fuglefangeren sparte livet hennes. I stedet valgte han en fin, ung hane som akkurat hadde begynt å få kam. Men fra sittepinnen protesterte hanen med ynkelig stemme:
 
-«Dreper du meg, hvem skal da varsle deg når dagen gryr? Hvem skal vekke deg til det daglige arbeidet? Hvem skal si fra når du må se til fuglefella om morgenen?»
+«Dreper du meg, hvem skal da varsle deg når dagen gryr? Hvem skal vekke deg til det daglige arbeidet? Hvem skal si fra når du må se til fella om morgenen?»
 
-Fuglefangeren svarte: «Det du sier, er sant. Du er veldig flink til å fortelle hva klokka er. Men vennen min og jeg må ha middag».
+Fuglefangeren svarte: «Det du sier, er sant. Du er veldig flink til å si hva klokka er. Men vennen min og jeg må ha middag.»
 
 Nød kjenner ingen lov.

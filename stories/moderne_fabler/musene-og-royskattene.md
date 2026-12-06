@@ -9,18 +9,18 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "8e5b2c8b97e65fcebbe8c8e3e86a5179fd1d7069158b5adcf92d9f7a6e3dd22a"
-audio_url: "https://media.umebocchi.my.id/audio/stories/musene-og-royskattene/bf93c710b8e65d0d2aa69cd48a2c64b3.mp3"
-sentence_timings: [["s-39843ed6d066", 411, 4551], ["s-2f2b035c41e3", 4601, 6315], ["s-c14f00119ebe", 6375, 8560], ["s-d81c7c052778", 9540, 13624], ["s-c639c39929f8", 13674, 17727], ["s-7a291a1c4018", 17767, 20590], ["s-48f3c605f9ee", 20610, 24894], ["s-d09be1a43f84", 25064, 29718], ["s-264fd7c025ef", 29758, 32120], ["s-0175395e5b3e", 33361, 38028], ["s-4ab7cddf8a79", 38068, 40371], ["s-476e762f9865", 40391, 43275], ["s-17dfd0ba004f", 43315, 46680], ["s-1930119f8b2e", 47650, 51286], ["s-32cc01f4bf33", 51326, 54750], ["s-119d33fafc93", 54780, 58816], ["s-4f9c4271b378", 58856, 61720], ["s-01ff9f6c52e9", 62773, 65360]]
-sentence_spans: [["s-39843ed6d066", 0, 53], ["s-2f2b035c41e3", 54, 72], ["s-c14f00119ebe", 73, 97], ["s-d81c7c052778", 99, 161], ["s-c639c39929f8", 162, 222], ["s-7a291a1c4018", 223, 264], ["s-48f3c605f9ee", 265, 329], ["s-d09be1a43f84", 330, 405], ["s-264fd7c025ef", 406, 441], ["s-0175395e5b3e", 443, 509], ["s-4ab7cddf8a79", 510, 536], ["s-476e762f9865", 537, 583], ["s-17dfd0ba004f", 584, 638], ["s-1930119f8b2e", 640, 691], ["s-32cc01f4bf33", 692, 737], ["s-119d33fafc93", 738, 798], ["s-4f9c4271b378", 799, 844], ["s-01ff9f6c52e9", 846, 879]]
+content_sha256: "bee0410cfedf86b8a435d9c0a1f15e0d5b71cc42c5dcbab77f2e91e5b60651da"
+audio_url: "https://media.umebocchi.my.id/audio/stories/musene-og-royskattene/e5d355dedf3d49eb4751d82e6756688a.mp3"
+sentence_timings: [["s-23cff820f9e2", 642, 4112], ["s-b31bd25589b7", 4132, 5536], ["s-c14f00119ebe", 5576, 7080], ["s-d81c7c052778", 8441, 12905], ["s-c639c39929f8", 12935, 16968], ["s-6e48405364dd", 17008, 22934], ["s-d09be1a43f84", 22954, 27938], ["s-264fd7c025ef", 28158, 30160], ["s-3e427aca1bd4", 31241, 35647], ["s-4ab7cddf8a79", 35677, 37730], ["s-fd2164f56a5b", 37770, 41355], ["s-17dfd0ba004f", 41395, 44640], ["s-10d88bc21a17", 45721, 49386], ["s-b816b2d97247", 49426, 52090], ["s-c5f4f6bd40c9", 52110, 56636], ["s-4f9c4271b378", 56676, 58980], ["s-01ff9f6c52e9", 60333, 62920]]
+sentence_spans: [["s-23cff820f9e2", 0, 51], ["s-b31bd25589b7", 52, 66], ["s-c14f00119ebe", 67, 91], ["s-d81c7c052778", 93, 155], ["s-c639c39929f8", 156, 216], ["s-6e48405364dd", 217, 315], ["s-d09be1a43f84", 316, 391], ["s-264fd7c025ef", 392, 427], ["s-3e427aca1bd4", 429, 498], ["s-4ab7cddf8a79", 499, 525], ["s-fd2164f56a5b", 526, 575], ["s-17dfd0ba004f", 576, 630], ["s-10d88bc21a17", 632, 684], ["s-b816b2d97247", 685, 729], ["s-c5f4f6bd40c9", 730, 787], ["s-4f9c4271b378", 788, 833], ["s-01ff9f6c52e9", 835, 868]]
 ---
 
-Røyskattene og musene førte en evig krig seg imellom. Det fløt mye blod. Røyskattene vant alltid.
+Røyskattene og musene lå i evig krig med hverandre. Mye blod fløt. Røyskattene vant alltid.
 
-Musene mente at de ofte tapte fordi hæren manglet egne ledere. De mente også at manglende orden gjorde dem utsatt for fare. Musene valgte ledere fra kjente familier. De valgte også sterke og kloke mus, og mus som viste mot i kamp. De trente hæren og delte den inn i soldatgrupper, regimenter og bataljoner. Slik sto hæren bedre ordnet i kamp.
+Musene mente at de ofte tapte fordi hæren manglet egne ledere. De mente også at manglende orden gjorde dem utsatt for fare. Derfor valgte de ledere fra kjente familier, sterke og kloke mus og mus som hadde vist mot i kamp. De trente hæren og delte den inn i soldatgrupper, regimenter og bataljoner. Slik sto hæren bedre ordnet i kamp.
 
-Da hæren var klar, sa musenes budbringer høyt at de erklærte krig. Han utfordret røyskattene. De nyvalgte generalene bandt strå rundt hodet. Slik skilte generalene seg lettere ut blant soldatene.
+Da hæren var klar, ropte musenes budbringer høyt at de erklærte krig. Han utfordret røyskattene. De nyvalgte generalene bandt et strå rundt hodet. Slik skilte generalene seg lettere ut blant soldatene.
 
-Kampen var knapt i gang da musene flyktet i panikk. De sprang så fort de klarte mot hullene sine. Generalene fikk ikke plass i hullene på grunn av stråpynten. Røyskattene fanget og spiste alle generalene.
+Kampen var knapt i gang før musene flyktet i panikk. De sprang så fort de kunne mot hullene sine. Generalene kom ikke inn i hullene på grunn av stråpynten. Røyskattene fanget og spiste alle generalene.
 
 Jo større ære, desto større fare.

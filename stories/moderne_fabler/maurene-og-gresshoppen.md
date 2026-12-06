@@ -1,7 +1,7 @@
 ---
 slug: "maurene-og-gresshoppen"
 title: "Maurene og gresshoppen"
-cefr_level: "A2"
+cefr_level: "A1"
 group: "moderne_fabler"
 is_ready: true
 language: "nb"
@@ -9,16 +9,16 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "eddc554014e3e566706a9d6f4e46b833c2f31f9caa0f2aa703f39ad44576294b"
-audio_url: "https://media.umebocchi.my.id/audio/stories/maurene-og-gresshoppen/d3124f482569ceeaaeb08ef131273456.mp3"
-sentence_timings: [["s-cae4a36695ea", 481, 3586], ["s-a03c982d97cc", 3626, 6029], ["s-b9035eced0a6", 6079, 7992], ["s-92ac190895f7", 8032, 10236], ["s-aa6b9ebe09b1", 10276, 12880], ["s-b123b319b50e", 14143, 18680], ["s-f54236a03b43", 20003, 22252], ["s-9f5b5d365320", 22282, 24280], ["s-91560b23eec5", 25471, 30132], ["s-ef28df623874", 30272, 33560]]
-sentence_spans: [["s-cae4a36695ea", 0, 37], ["s-a03c982d97cc", 38, 73], ["s-b9035eced0a6", 74, 99], ["s-92ac190895f7", 100, 126], ["s-aa6b9ebe09b1", 127, 167], ["s-b123b319b50e", 169, 226], ["s-f54236a03b43", 228, 261], ["s-9f5b5d365320", 262, 293], ["s-91560b23eec5", 295, 351], ["s-ef28df623874", 352, 407]]
+content_sha256: "6c5970f39be6a276c8d454b262452c46d17a3898e854549092e3404f681cc919"
+audio_url: "https://media.umebocchi.my.id/audio/stories/maurene-og-gresshoppen/9bd65981152d88c9dcfa98ea07148f78.mp3"
+sentence_timings: [["s-5da26ea47fe6", 801, 4787], ["s-a1a5418d93ba", 4867, 7370], ["s-7bb56f129be4", 7410, 9013], ["s-a0d910ba6c1d", 9043, 10935], ["s-7e8468f3dd8f", 10975, 14280], ["s-7142935be7b1", 15423, 18720], ["s-9a37bf21edea", 19712, 22634], ["s-caf5d66702ca", 22654, 24200], ["s-3589b54113e6", 25341, 26825], ["s-95b10a0431d4", 26885, 29171], ["s-e6811c95c123", 29211, 32038]]
+sentence_spans: [["s-5da26ea47fe6", 0, 50], ["s-a1a5418d93ba", 51, 85], ["s-7bb56f129be4", 86, 110], ["s-a0d910ba6c1d", 111, 133], ["s-7e8468f3dd8f", 134, 174], ["s-7142935be7b1", 176, 230], ["s-9a37bf21edea", 232, 273], ["s-caf5d66702ca", 274, 296], ["s-3589b54113e6", 298, 316], ["s-95b10a0431d4", 317, 348], ["s-e6811c95c123", 349, 379]]
 ---
 
-En fin vinterdag tørket maurene korn. De hadde samlet kornet om sommeren. En gresshoppe gikk forbi. Han holdt på å dø av sult. «Vær så snill, gi meg litt mat!» ba han.
+En kald vinterdag satt maurene ute og tørket korn. De hadde samlet mat hele sommeren. En gresshoppe kom forbi. Han var veldig sulten. «Vær så snill, gi meg litt mat!» sa han.
 
-Maurene spurte: «Hvorfor samlet du ikke mat om sommeren?»
+Maurene spurte: «Hvorfor samlet du ikke mat i sommer?»
 
-«Jeg hadde ikke tid», svarte han. «Jeg brukte dagene på å synge.»
+«Jeg hadde ikke tid», svarte gresshoppen. «Jeg sang hele dagen.»
 
-«Du var dum som sang hele sommeren!» sa de og lo av ham. «Da får du danse til sengs uten kveldsmat om vinteren.»
+Maurene lo av ham. «Du sang hele sommeren», sa de. «Da får du danse om vinteren!»

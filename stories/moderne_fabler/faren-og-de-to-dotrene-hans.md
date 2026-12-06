@@ -1,7 +1,7 @@
 ---
 slug: "faren-og-de-to-dotrene-hans"
 title: "Faren og de to døtrene hans"
-cefr_level: "A2"
+cefr_level: "A1"
 group: "moderne_fabler"
 is_ready: true
 language: "nb"
@@ -9,16 +9,16 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "f64b31a69da70d8652a1aab03f4251fd8b83b32962b3e3ad3649584bdcc37da9"
-audio_url: "https://media.umebocchi.my.id/audio/stories/faren-og-de-to-dotrene-hans/307a83a71e173271df6d5f671158a4c8.mp3"
-sentence_timings: [["s-f3a11a0792a5", 491, 3004], ["s-02b7c7a16708", 3034, 5607], ["s-daa0d7217876", 5637, 8531], ["s-6a77047392c9", 8671, 12136], ["s-29c922f11f36", 12156, 15400], ["s-7bf359df67be", 16381, 18927], ["s-b98a1a783dfc", 18947, 21073], ["s-83363243cef2", 21113, 24080], ["s-320e2dbaf4ff", 25451, 28325], ["s-1a67d55d0b70", 28345, 30268], ["s-9be2b6742e44", 30308, 33793], ["s-e83693b9acad", 33813, 36938], ["s-869e85a5c0f5", 36978, 38520], ["s-332a90d8b132", 39862, 44854], ["s-b3d7f6f09ca8", 44874, 47440]]
-sentence_spans: [["s-f3a11a0792a5", 0, 23], ["s-02b7c7a16708", 24, 56], ["s-daa0d7217876", 57, 95], ["s-6a77047392c9", 96, 158], ["s-29c922f11f36", 159, 213], ["s-7bf359df67be", 215, 244], ["s-b98a1a783dfc", 245, 268], ["s-83363243cef2", 269, 326], ["s-320e2dbaf4ff", 328, 373], ["s-1a67d55d0b70", 374, 418], ["s-9be2b6742e44", 419, 476], ["s-e83693b9acad", 477, 537], ["s-869e85a5c0f5", 538, 565], ["s-332a90d8b132", 567, 634], ["s-b3d7f6f09ca8", 635, 687]]
+content_sha256: "721404a98a2c71d0da58779a011b5193b8c5c476726ab80239ac193e6e5dddc0"
+audio_url: "https://media.umebocchi.my.id/audio/stories/faren-og-de-to-dotrene-hans/aafe96cfa90895db44fd3d328a2a8709.mp3"
+sentence_timings: [["s-f3a11a0792a5", 511, 2765], ["s-cb0c03f39d58", 2795, 5209], ["s-3ec02144ae2f", 5229, 7293], ["s-4aebaa71d06a", 7313, 9737], ["s-fd6944f2e5d9", 9757, 11520], ["s-a5719ff01edb", 12451, 15406], ["s-dafd1e60c27e", 15436, 17350], ["s-932f4724e8c2", 17370, 19474], ["s-0f64a7eaa76b", 19494, 21297], ["s-655d9814e2e1", 21337, 22760], ["s-2e45289927bd", 23901, 26765], ["s-0ba67d126bc4", 26785, 28949], ["s-2a688a90901f", 28969, 31553], ["s-56ea2808761c", 31583, 34498], ["s-4d37adfd7646", 34528, 36040], ["s-721ccf21cea4", 36861, 41130], ["s-1af1e96a746a", 41191, 42895], ["s-71e1059c3a79", 42915, 45200]]
+sentence_spans: [["s-f3a11a0792a5", 0, 23], ["s-cb0c03f39d58", 24, 53], ["s-3ec02144ae2f", 54, 73], ["s-4aebaa71d06a", 74, 105], ["s-fd6944f2e5d9", 106, 130], ["s-a5719ff01edb", 132, 173], ["s-dafd1e60c27e", 174, 207], ["s-932f4724e8c2", 208, 230], ["s-0f64a7eaa76b", 231, 255], ["s-655d9814e2e1", 256, 281], ["s-2e45289927bd", 283, 326], ["s-0ba67d126bc4", 327, 360], ["s-2a688a90901f", 361, 393], ["s-56ea2808761c", 394, 430], ["s-4d37adfd7646", 431, 456], ["s-721ccf21cea4", 458, 507], ["s-1af1e96a746a", 508, 522], ["s-71e1059c3a79", 523, 565]]
 ---
 
-En mann hadde to døtre. Den ene var gift med en gartner. Den andre var gift med en teglbrenner. Etter en tid besøkte faren dattera som var gift med gartneren. Han spurte hvordan hun hadde det, og hvordan alt gikk.
+En mann hadde to døtre. Den ene var gift med en mann. Han dyrket planter. Den andre var gift med en mann. Han laget stein til hus.
 
-Hun sa: «Alt går bra med meg. Jeg har bare ett ønske. Jeg håper det kommer mye regn, så plantene får nok vann».
+En dag besøkte faren den første datteren. Han spurte hvordan hun hadde det. Hun sa: «Alt går fint! Jeg ønsker meg mye regn. Da vokser plantene godt.»
 
-Kort tid etter besøkte han den andre dattera. Han spurte også henne hvordan hun hadde det. Hun svarte: «Jeg mangler ingenting og har bare ett ønske. Jeg håper det tørre været fortsetter, med sterk og varm sol. Da kan teglsteinene tørke».
+Litt senere besøkte han den andre datteren. Han spurte hvordan hun hadde det. Hun sa: «Jeg har det veldig bra! Jeg ønsker meg tørt vær og varm sol. Da tørker steinene fort.»
 
-Faren sa til henne: «Søstera di ønsker regn, og du ønsker tørt vær. Hvem av dere skal jeg slutte meg til i ønsket mitt?»
+Da smilte faren og sa: «Søsteren din vil ha regn. Du vil ha sol. Hvem av dere skal jeg ønske godt vær for?»

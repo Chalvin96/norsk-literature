@@ -9,12 +9,12 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "a701f6f1d29f9501b8d90f85be55bf88dafb5beb64b406e3b6eba9c27bd16458"
-audio_url: "https://media.umebocchi.my.id/audio/stories/haren-og-skilpadden/061d06e59bcbb0c313331530be8fa92b.mp3"
-sentence_timings: [["s-977c45485fdd", 480, 4862], ["s-b711bf8139dd", 4902, 10565], ["s-b8204994ef95", 10605, 14607], ["s-b716915e9bdb", 14627, 18549], ["s-cf642dfd682e", 18579, 21711], ["s-534393b1da5f", 21731, 28394], ["s-40f0b0ccd6f5", 28414, 32056], ["s-496b89be200f", 32076, 34677], ["s-c2f844dc0372", 34717, 40200], ["s-d5890f6fe212", 41121, 45440]]
-sentence_spans: [["s-977c45485fdd", 0, 71], ["s-b711bf8139dd", 72, 161], ["s-b8204994ef95", 162, 224], ["s-b716915e9bdb", 225, 292], ["s-cf642dfd682e", 293, 332], ["s-534393b1da5f", 333, 436], ["s-40f0b0ccd6f5", 437, 484], ["s-496b89be200f", 485, 531], ["s-c2f844dc0372", 532, 626], ["s-d5890f6fe212", 628, 669]]
+content_sha256: "9e4bebcb31516c322e669cb82bd9af68cf0f089f4731bd9dc8b6d600fa4dfc2f"
+audio_url: "https://media.umebocchi.my.id/audio/stories/haren-og-skilpadden/48bad7ddd144702ac34cef05dbbbcbe9.mp3"
+sentence_timings: [["s-977c45485fdd", 510, 6463], ["s-b711bf8139dd", 6503, 12266], ["s-b11aefd7645f", 12286, 16468], ["s-b716915e9bdb", 16508, 20610], ["s-cf642dfd682e", 20630, 23231], ["s-cd901d39c229", 23271, 29754], ["s-b5ca08eb51a2", 29774, 33096], ["s-70df96d45f12", 33136, 36458], ["s-41885b8ad65f", 36478, 41320], ["s-d5890f6fe212", 42241, 46560]]
+sentence_spans: [["s-977c45485fdd", 0, 71], ["s-b711bf8139dd", 72, 161], ["s-b11aefd7645f", 162, 222], ["s-b716915e9bdb", 223, 290], ["s-cf642dfd682e", 291, 330], ["s-cd901d39c229", 331, 437], ["s-b5ca08eb51a2", 438, 484], ["s-70df96d45f12", 485, 536], ["s-41885b8ad65f", 537, 616], ["s-d5890f6fe212", 618, 659]]
 ---
 
-En hare gjorde en dag narr av skilpaddens korte bein og langsomme fart. Skilpadden svarte leende: «Selv om du er rask som vinden, skal jeg slå deg i et kappløp.» Haren mente at det var helt umulig, men gikk med på forslaget. De ble enige om at reven skulle velge løypa og bestemme målstreken. På dagen for løpet startet de samtidig. Skilpadden stoppet ikke et øyeblikk, men fortsatte i et sakte og jevnt tempo rett til slutten av løypa. Haren la seg ned ved veikanten og sovnet tungt. Til slutt våknet han og løp så fort han kunne. Da så han at skilpadden hadde nådd målstreken og satt og småsov etter at hun var blitt sliten.
+En hare gjorde en dag narr av skilpaddens korte bein og langsomme fart. Skilpadden svarte leende: «Selv om du er rask som vinden, skal jeg slå deg i et kappløp.» Haren mente at det var helt umulig, men sa ja til forslaget. De ble enige om at reven skulle velge løypa og bestemme målstreken. På dagen for løpet startet de samtidig. Skilpadden stanset ikke et øyeblikk, men fortsatte i et sakte og jevnt tempo helt fram til enden av løypa. Haren la seg ned ved veikanten og sovnet dypt. Til slutt våknet han og løp så fort han bare kunne. Da så han at skilpadden hadde nådd målstreken og satt og blundet etter strevet.
 
 Den som går sakte og jevnt, vinner løpet.

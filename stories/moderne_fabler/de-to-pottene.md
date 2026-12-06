@@ -1,7 +1,7 @@
 ---
 slug: "de-to-pottene"
 title: "De to pottene"
-cefr_level: "A2"
+cefr_level: "A1"
 group: "moderne_fabler"
 is_ready: true
 language: "nb"
@@ -9,14 +9,14 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "b797de7560661636ec51aa5dcc9e84d0624cf8fec75046c8f582921966348e1c"
-audio_url: "https://media.umebocchi.my.id/audio/stories/de-to-pottene/f2408a462b70cf0e9a2f6836e02fee40.mp3"
-sentence_timings: [["s-960bd8f956af", 341, 3892], ["s-bfbd4e2273f5", 3912, 6640], ["s-82b641ec11ff", 7691, 12128], ["s-f18543fa3f39", 12178, 13571], ["s-d8df5e374422", 13591, 16436], ["s-2688a10c096d", 16576, 19000], ["s-a5f9f7761b3f", 20345, 22640]]
-sentence_spans: [["s-960bd8f956af", 0, 48], ["s-bfbd4e2273f5", 49, 92], ["s-82b641ec11ff", 94, 155], ["s-f18543fa3f39", 156, 173], ["s-d8df5e374422", 174, 217], ["s-2688a10c096d", 218, 266], ["s-a5f9f7761b3f", 268, 301]]
+content_sha256: "fd3d118d0aabe48d0436add82e6230a84edb1c07203a77465b8afcf90786ff7f"
+audio_url: "https://media.umebocchi.my.id/audio/stories/de-to-pottene/ae1600967cae9d03e9efdde60003824b.mp3"
+sentence_timings: [["s-0afe8ecfadfc", 632, 3249], ["s-a81b615a4602", 3289, 7040], ["s-ad844e7dc2a5", 8271, 12530], ["s-f18543fa3f39", 12590, 14253], ["s-74916a7400f7", 14283, 16738], ["s-93155149c82f", 16778, 17920], ["s-a5f9f7761b3f", 19265, 21560]]
+sentence_spans: [["s-0afe8ecfadfc", 0, 30], ["s-a81b615a4602", 31, 97], ["s-ad844e7dc2a5", 99, 168], ["s-f18543fa3f39", 169, 186], ["s-74916a7400f7", 187, 234], ["s-93155149c82f", 235, 262], ["s-a5f9f7761b3f", 264, 297]]
 ---
 
-Ei elv førte med seg to potter nedover strømmen. Den ene var av leire, den andre av messing.
+To potter fløt nedover ei elv. Den ene potta var laget av jord, og den andre var laget av metall.
 
-Leirpotta sa til messingpotta: «Vær så snill å holde avstand. Kom ikke nær meg. Om du så vidt rører meg, går jeg i stykker. I tillegg ønsker jeg slett ikke å være nær deg».
+Jordpotta sa til metallpotta: «Vær så snill, hold deg langt unna meg. Kom ikke nær meg. Hvis du bare rører meg litt, går jeg i stykker. Jeg vil ikke være nær deg.»
 
 De som er like, blir best venner.

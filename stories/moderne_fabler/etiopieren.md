@@ -9,14 +9,14 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "35a9279440c9ac51fcd1eff9e5457e4cc83b9c5b399a8ded2d58e456cfdccafb"
-audio_url: "https://media.umebocchi.my.id/audio/stories/etiopieren/36c0c22820609d54a05fc1f1fe8dca65.mp3"
-sentence_timings: [["s-8f19f9c07338", 481, 2846], ["s-fbe093348364", 2886, 6614], ["s-8b70c41efd3d", 6654, 9600], ["s-7730546cf627", 11071, 14946], ["s-02541ed13a8c", 14976, 18792], ["s-f15f8cc06207", 18822, 21435], ["s-f55c1c56e6d6", 21455, 24880], ["s-581145ab0f72", 25963, 29360]]
-sentence_spans: [["s-8f19f9c07338", 0, 31], ["s-fbe093348364", 32, 95], ["s-8b70c41efd3d", 96, 158], ["s-7730546cf627", 160, 221], ["s-02541ed13a8c", 222, 271], ["s-f15f8cc06207", 272, 303], ["s-f55c1c56e6d6", 304, 360], ["s-581145ab0f72", 362, 406]]
+content_sha256: "e887e94b6ff3f7b5ece579621d2348b1ad04e184dee2c266d75406fd0507d646"
+audio_url: "https://media.umebocchi.my.id/audio/stories/etiopieren/c1f50b5825932ff403a346223bc7d955.mp3"
+sentence_timings: [["s-8f19f9c07338", 351, 2426], ["s-60f7e564a3e6", 2466, 5793], ["s-8b70c41efd3d", 5813, 8800], ["s-94ceffc5a184", 10271, 14728], ["s-8a52832ff299", 14748, 18053], ["s-f15f8cc06207", 18073, 20697], ["s-a16e989bb879", 20737, 22560], ["s-52641c52bb9c", 23935, 25817]]
+sentence_spans: [["s-8f19f9c07338", 0, 31], ["s-60f7e564a3e6", 32, 91], ["s-8b70c41efd3d", 92, 154], ["s-94ceffc5a184", 156, 228], ["s-8a52832ff299", 229, 277], ["s-f15f8cc06207", 278, 309], ["s-a16e989bb879", 310, 338], ["s-52641c52bb9c", 340, 375]]
 ---
 
-En mann kjøpte en svart tjener. Mannen trodde at skitt hadde gitt tjeneren den mørke hudfargen. Han mente at de tidligere herrene hadde stelt tjeneren dårlig.
+En mann kjøpte en svart tjener. Mannen trodde at skitt hadde gitt tjeneren den mørke huden. Han mente at de tidligere herrene hadde stelt tjeneren dårlig.
 
-Mannen tok tjeneren med hjem og prøvde alle slags vaskemåter. Han skrubbet tjeneren om og om igjen, uten stans. Tjeneren ble kraftig forkjølet. Men verken hudfargen eller fargen i ansiktet endret seg.
+Mannen tok tjeneren med hjem og prøvde å vaske ham på alle mulige måter. Han skrubbet tjeneren igjen og igjen uten stopp. Tjeneren ble kraftig forkjølet. Men huden endret ikke farge.
 
-Det som er medfødt, blir værende hele livet.
+Det som er medfødt, varer livet ut.

@@ -1,7 +1,7 @@
 ---
 slug: "det-lekne-eselet"
 title: "Det lekne eselet"
-cefr_level: "A2"
+cefr_level: "A1"
 group: "moderne_fabler"
 is_ready: true
 language: "nb"
@@ -9,12 +9,12 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "451212e5fa56946785476ebd278cd5b717f0eb86f41e3348bdc218243ec0800f"
-audio_url: "https://media.umebocchi.my.id/audio/stories/det-lekne-eselet/8b52d75e79b82dbb9c1f7bd706af9570.mp3"
-sentence_timings: [["s-db4c86b35623", 801, 3405], ["s-1f1e7fb4d6cf", 3445, 7111], ["s-e34868bd0e01", 7141, 10516], ["s-c6877b107b6b", 10556, 12880], ["s-f6c5d512f3fd", 13991, 18370], ["s-f5cc9bc59846", 18410, 20114], ["s-c408f59003d1", 20144, 22800]]
-sentence_spans: [["s-db4c86b35623", 0, 44], ["s-1f1e7fb4d6cf", 45, 89], ["s-e34868bd0e01", 90, 142], ["s-c6877b107b6b", 143, 186], ["s-f6c5d512f3fd", 188, 241], ["s-f5cc9bc59846", 242, 268], ["s-c408f59003d1", 269, 320]]
+content_sha256: "3ef26ca9707ad1fbf6e7dc146a26aa8f708b2133840163bdb82aa4af090edfff"
+audio_url: "https://media.umebocchi.my.id/audio/stories/det-lekne-eselet/88d31d3a039dff406ba5a234f70b2a48.mp3"
+sentence_timings: [["s-3ded0d19f3cb", 441, 2906], ["s-ea3ebdd083d8", 2926, 5111], ["s-001de4bf79c1", 5151, 7556], ["s-0a4f6f86eabb", 7576, 9440], ["s-5c1041282adb", 10812, 14872], ["s-0c988de14e5e", 14912, 16656], ["s-ec8afe3bb286", 16696, 18440]]
+sentence_spans: [["s-3ded0d19f3cb", 0, 33], ["s-ea3ebdd083d8", 34, 66], ["s-001de4bf79c1", 67, 100], ["s-0a4f6f86eabb", 101, 138], ["s-5c1041282adb", 140, 186], ["s-0c988de14e5e", 187, 203], ["s-ec8afe3bb286", 204, 233]]
 ---
 
-Et esel klatret opp på taket til en bygning. Der hoppet det omkring og ødela taksteinene. Eieren gikk opp etter eselet og jaget det raskt ned. Han slo eselet hardt med en tykk treklubbe.
+Et esel klatret opp på et hustak. Det hoppet rundt og ødela taket. Eieren gikk opp og jaget det ned. Han ble sint og slo det med en pinne.
 
-Eselet sa: «Jeg så jo apen gjøre akkurat dette i går. Da lo dere alle hjertelig. Det virket som dere syntes det var veldig morsomt.»
+Eselet sa: «Jeg så apen gjøre det samme i går. Da lo dere alle. Dere syntes det var morsomt.»

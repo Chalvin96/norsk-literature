@@ -9,14 +9,14 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "c5e2da3ad4c9bc8b28ffae709c2eba871c257ddfdc8d0205372a8186dfcfc7b8"
-audio_url: "https://media.umebocchi.my.id/audio/stories/bonden-og-tranene/b9af37ecf8020caa682cada915b3275c.mp3"
-sentence_timings: [["s-bb6e1a1a9309", 431, 3926], ["s-15c7e77621ba", 3946, 7431], ["s-92483c66e99c", 7471, 10355], ["s-39c6a52a06d4", 10375, 12398], ["s-7d47a3d3bcdf", 12418, 13720], ["s-d2f423b9442b", 14751, 18345], ["s-166587ca9cd4", 18385, 21089], ["s-72d8c9b14771", 21119, 24433], ["s-a2ea8c5793d2", 24453, 27377], ["s-576edd9ae65b", 27407, 29920], ["s-c94814e30cb0", 31234, 34000]]
-sentence_spans: [["s-bb6e1a1a9309", 0, 61], ["s-15c7e77621ba", 62, 123], ["s-92483c66e99c", 124, 173], ["s-39c6a52a06d4", 174, 205], ["s-7d47a3d3bcdf", 206, 231], ["s-d2f423b9442b", 233, 288], ["s-166587ca9cd4", 289, 333], ["s-72d8c9b14771", 334, 380], ["s-a2ea8c5793d2", 381, 434], ["s-576edd9ae65b", 435, 488], ["s-c94814e30cb0", 490, 534]]
+content_sha256: "986550117f866aa37c7afe6592ae1c586491b40c3545d000356e8b06de9f61fe"
+audio_url: "https://media.umebocchi.my.id/audio/stories/bonden-og-tranene/18e0dd3c4fecfa3c5a258f229eb24746.mp3"
+sentence_timings: [["s-bb6e1a1a9309", 481, 4626], ["s-15c7e77621ba", 4666, 8511], ["s-bc24f279d469", 8571, 11235], ["s-39c6a52a06d4", 11295, 13358], ["s-7d47a3d3bcdf", 13398, 14960], ["s-97427effbca8", 15981, 20006], ["s-0df48c492785", 20046, 22349], ["s-e393d272ecdf", 22379, 25474], ["s-a2ea8c5793d2", 25494, 28098], ["s-b03a154fcbfe", 28118, 29880], ["s-c676f494a0a1", 31346, 33600]]
+sentence_spans: [["s-bb6e1a1a9309", 0, 61], ["s-15c7e77621ba", 62, 123], ["s-bc24f279d469", 124, 170], ["s-39c6a52a06d4", 171, 202], ["s-7d47a3d3bcdf", 203, 228], ["s-97427effbca8", 230, 288], ["s-0df48c492785", 289, 329], ["s-e393d272ecdf", 330, 377], ["s-a2ea8c5793d2", 378, 431], ["s-b03a154fcbfe", 432, 465], ["s-c676f494a0a1", 467, 504]]
 ---
 
-Noen traner fant mat på en åker som nylig var sådd med hvete. Lenge skremte bonden dem bort mens han svingte en tom slynge. Fuglene så at bonden bare svingte slynga i lufta. Da sluttet de å bry seg om den. De ville ikke flytte seg.
+Noen traner fant mat på en åker som nylig var sådd med hvete. Lenge skremte bonden dem bort mens han svingte en tom slynge. Fuglene så at han bare svingte slynga i lufta. Da sluttet de å bry seg om den. De ville ikke flytte seg.
 
-Bonden fylte slynga med steiner og drepte mange av dem. Resten av fuglene forlot straks åkrene hans. De sa til de andre: «Nå må vi dra til Liliput. Denne mannen nøyer seg ikke lenger med å skremme oss. Han viser oss på alvor at han kan gjøre mer enn det».
+Så fylte bonden slynga med steiner og drepte mange av dem. Resten fløy straks bort fra åkrene hans. De sa til hverandre: «Nå må vi dra til Liliput. Denne mannen nøyer seg ikke lenger med å skremme oss. Nå viser han at han mener alvor.»
 
-Dersom ord ikke strekker til, må slag følge.
+Når ord ikke er nok, må handling til.

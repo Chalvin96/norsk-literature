@@ -10,27 +10,27 @@ license: "Creative Commons Attribution-Share Alike 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.no"
 authors: "Peter Christen Asbjørnsen (1812–1885) and Jørgen Moe (1813–1882)"
 source_revision: "261642"
-content_sha256: "e2898bdd4995dde851c673ab5cad480a3076ae4801c8e4e22c05f36d6fd7da37"
-audio_url: "https://media.umebocchi.my.id/audio/stories/bjornen-og-reven-eventyr/8027180f820131c9de74b1efc403850e.mp3"
-sentence_timings: [["s-5b5441cd3687", 783, 4138], ["s-4c68bdb573f9", 5442, 7449], ["s-db52f2f28b18", 7509, 10520], ["s-d650bfd7ee4c", 11260, 13480], ["s-dc0c0d93bce8", 14573, 17599], ["s-de5a933ef419", 18852, 21872], ["s-396954b088b0", 21892, 24320], ["s-c8bb20a23a5b", 25621, 29204], ["s-4b318060d513", 29254, 33849], ["s-6cf448d8bb61", 33869, 36711], ["s-891690b9aeef", 36901, 39094], ["s-95a3988d787e", 39114, 40875], ["s-707d9a0ff75f", 40895, 44579], ["s-7a0fc62ca814", 44729, 45880], ["s-979f2cb02f75", 46921, 48844], ["s-69edeb53383b", 48874, 53671], ["s-b485b6f997c1", 53732, 55434], ["s-acc702a020b6", 55454, 56796], ["s-65d216d7c08a", 56816, 59080], ["s-9b89096e3342", 59730, 59745], ["s-802e2141e24f", 61507, 63218], ["s-410cc7f24c5a", 64571, 68507], ["s-5e25a30d2532", 68547, 70610], ["s-615877e7809d", 70650, 73695], ["s-a8bd783b7684", 73735, 77200], ["s-3729a3b03c16", 78141, 81289], ["s-d929352bd65a", 81329, 85520], ["s-65471cd69b26", 86722, 91075], ["s-4503d50671f7", 91105, 92680], ["s-55c8143f3d77", 93622, 96440], ["s-b0e7a0d81b8f", 97272, 98328], ["s-9884a7d4b18a", 98348, 100440], ["s-02a656c88774", 101665, 103520], ["s-e7cfa34618cb", 104551, 107466], ["s-ab32d7f0902b", 107646, 112374], ["s-07670ae2f612", 112394, 115640], ["s-e216d0587dcf", 116471, 119880], ["s-3d912d539e69", 121173, 122127], ["s-e5ddafbd1296", 122187, 125400], ["s-87d998fd1fbb", 126161, 128800], ["s-fa62c16ceee9", 129652, 131400], ["s-33e1db18354b", 132942, 135910], ["s-9ebc43298c3f", 135950, 138156], ["s-422fa2d9f56f", 138176, 139880], ["s-0441b6468777", 140921, 145408], ["s-b6003c1240be", 145468, 150457], ["s-d28c1dd69209", 150477, 152320], ["s-bc4400ef8a6a", 153342, 157034], ["s-a6ffacf079e4", 157054, 159000], ["s-73150ac437f1", 159923, 162079], ["s-d76481f0c024", 163431, 166104], ["s-94c158872e58", 166144, 168808], ["s-d73cdce9accc", 168828, 170650], ["s-35c7920fbf3a", 170670, 174235], ["s-37a1bc048454", 174275, 178080], ["s-a14cc2c34d5e", 179041, 180604], ["s-c1da0aabba44", 180624, 183890], ["s-edbc3e658f05", 183920, 186095], ["s-899637f271ad", 186125, 188840], ["s-8ba4bf39a857", 189881, 192408], ["s-7d03739fc122", 192428, 195055], ["s-077f63be9a49", 195085, 197160], ["s-0547e0dea3fd", 198381, 200905], ["s-63f01ec6dded", 200935, 204170], ["s-ec2d3956bf18", 204210, 207255], ["s-513204139b2e", 207385, 210360], ["s-b859d4eea479", 211612, 215412], ["s-ec28b00222a0", 215452, 218280]]
-sentence_spans: [["s-5b5441cd3687", 0, 33], ["s-4c68bdb573f9", 35, 63], ["s-db52f2f28b18", 64, 118], ["s-d650bfd7ee4c", 120, 163], ["s-dc0c0d93bce8", 165, 230], ["s-de5a933ef419", 232, 277], ["s-396954b088b0", 278, 329], ["s-c8bb20a23a5b", 331, 392], ["s-4b318060d513", 393, 456], ["s-6cf448d8bb61", 457, 493], ["s-891690b9aeef", 494, 527], ["s-95a3988d787e", 528, 554], ["s-707d9a0ff75f", 555, 610], ["s-7a0fc62ca814", 611, 644], ["s-979f2cb02f75", 646, 674], ["s-69edeb53383b", 675, 745], ["s-b485b6f997c1", 746, 764], ["s-acc702a020b6", 765, 786], ["s-65d216d7c08a", 787, 830], ["s-9b89096e3342", 832, 835], ["s-802e2141e24f", 837, 870], ["s-410cc7f24c5a", 872, 931], ["s-5e25a30d2532", 932, 957], ["s-615877e7809d", 958, 1002], ["s-a8bd783b7684", 1003, 1064], ["s-3729a3b03c16", 1066, 1113], ["s-d929352bd65a", 1114, 1179], ["s-65471cd69b26", 1181, 1238], ["s-4503d50671f7", 1239, 1268], ["s-55c8143f3d77", 1270, 1323], ["s-b0e7a0d81b8f", 1325, 1331], ["s-9884a7d4b18a", 1332, 1364], ["s-02a656c88774", 1366, 1388], ["s-e7cfa34618cb", 1390, 1420], ["s-ab32d7f0902b", 1421, 1480], ["s-07670ae2f612", 1481, 1540], ["s-e216d0587dcf", 1542, 1603], ["s-3d912d539e69", 1605, 1608], ["s-e5ddafbd1296", 1609, 1671], ["s-87d998fd1fbb", 1673, 1719], ["s-fa62c16ceee9", 1721, 1747], ["s-33e1db18354b", 1749, 1785], ["s-9ebc43298c3f", 1786, 1816], ["s-422fa2d9f56f", 1817, 1845], ["s-0441b6468777", 1847, 1930], ["s-b6003c1240be", 1931, 1997], ["s-d28c1dd69209", 1998, 2029], ["s-bc4400ef8a6a", 2031, 2087], ["s-a6ffacf079e4", 2088, 2122], ["s-73150ac437f1", 2124, 2157], ["s-d76481f0c024", 2159, 2201], ["s-94c158872e58", 2202, 2233], ["s-d73cdce9accc", 2234, 2257], ["s-35c7920fbf3a", 2258, 2312], ["s-37a1bc048454", 2313, 2390], ["s-a14cc2c34d5e", 2392, 2412], ["s-c1da0aabba44", 2413, 2466], ["s-edbc3e658f05", 2467, 2506], ["s-899637f271ad", 2507, 2562], ["s-8ba4bf39a857", 2564, 2598], ["s-7d03739fc122", 2599, 2654], ["s-077f63be9a49", 2655, 2697], ["s-0547e0dea3fd", 2699, 2736], ["s-63f01ec6dded", 2737, 2789], ["s-ec2d3956bf18", 2790, 2838], ["s-513204139b2e", 2839, 2898], ["s-b859d4eea479", 2900, 2943], ["s-ec28b00222a0", 2944, 2995]]
+content_sha256: "14b141516495b3bfcb86732194d81567d550c529b4f9a63f0eb3dff4f0c0c1e8"
+audio_url: "https://media.umebocchi.my.id/audio/stories/bjornen-og-reven-eventyr/abf25f98f7867a028e9095e96b2cf381.mp3"
+sentence_timings: [["s-5b5441cd3687", 783, 4138], ["s-38106f775369", 5361, 7729], ["s-226b522b0e24", 7770, 10800], ["s-4dbb522d1f14", 12044, 14760], ["s-dc0c0d93bce8", 15853, 18879], ["s-de5a933ef419", 20132, 23152], ["s-396954b088b0", 23172, 25600], ["s-c8bb20a23a5b", 26550, 30604], ["s-927dfe5ba73c", 30644, 37131], ["s-891690b9aeef", 37171, 38993], ["s-95a3988d787e", 39043, 41115], ["s-4ff3bcb7a696", 41155, 44498], ["s-7db6042a8048", 44538, 46080], ["s-979f2cb02f75", 47121, 49224], ["s-10252a209389", 49244, 53791], ["s-9dbdf0fd9ba5", 53821, 55554], ["s-acc702a020b6", 55584, 57216], ["s-179565ce2b88", 57256, 59720], ["s-9b89096e3342", 60370, 60385], ["s-802e2141e24f", 62147, 63858], ["s-410cc7f24c5a", 65211, 69147], ["s-5e25a30d2532", 69187, 71250], ["s-615877e7809d", 71290, 74335], ["s-a8bd783b7684", 74375, 77840], ["s-3729a3b03c16", 79031, 83251], ["s-5dae277e355a", 83291, 87080], ["s-65471cd69b26", 88322, 92454], ["s-40540c41525f", 92494, 94480], ["s-ed7df8ee3953", 95603, 98280], ["s-c619356121ef", 99323, 100308], ["s-9884a7d4b18a", 100328, 102400], ["s-02a656c88774", 103625, 105480], ["s-e7cfa34618cb", 106701, 108305], ["s-ab32d7f0902b", 108335, 112594], ["s-56739fb22987", 112624, 115720], ["s-e216d0587dcf", 116551, 119960], ["s-3d912d539e69", 121032, 121725], ["s-0aed144bf988", 121775, 125240], ["s-87d998fd1fbb", 126001, 128640], ["s-fa62c16ceee9", 129492, 131240], ["s-9c2de0f73136", 132251, 137175], ["s-422fa2d9f56f", 137205, 138800], ["s-cf50516c0913", 139841, 144629], ["s-b6003c1240be", 144669, 149217], ["s-8c5b8f1212b6", 149277, 151080], ["s-69203efd26bd", 152111, 156114], ["s-a6ffacf079e4", 156154, 157960], ["s-73150ac437f1", 158883, 161039], ["s-d76481f0c024", 162231, 164704], ["s-4101f2654737", 164724, 167047], ["s-d73cdce9accc", 167088, 168790], ["s-35c7920fbf3a", 168810, 171995], ["s-ed03aea3fcc6", 172015, 175800], ["s-a14cc2c34d5e", 177132, 179205], ["s-c1da0aabba44", 179235, 182511], ["s-edbc3e658f05", 182551, 185035], ["s-9562d378fef2", 185065, 187920], ["s-8ba4bf39a857", 188961, 191488], ["s-7d03739fc122", 191508, 194135], ["s-077f63be9a49", 194165, 196240], ["s-0547e0dea3fd", 197601, 200225], ["s-63f01ec6dded", 200255, 203650], ["s-5744b38f6297", 203690, 206855], ["s-513204139b2e", 207075, 210240], ["s-b859d4eea479", 211492, 215292], ["s-ec28b00222a0", 215332, 218160]]
+sentence_spans: [["s-5b5441cd3687", 0, 33], ["s-38106f775369", 35, 63], ["s-226b522b0e24", 64, 126], ["s-4dbb522d1f14", 128, 171], ["s-dc0c0d93bce8", 173, 238], ["s-de5a933ef419", 240, 285], ["s-396954b088b0", 286, 337], ["s-c8bb20a23a5b", 339, 400], ["s-927dfe5ba73c", 401, 502], ["s-891690b9aeef", 503, 536], ["s-95a3988d787e", 537, 563], ["s-4ff3bcb7a696", 564, 621], ["s-7db6042a8048", 622, 656], ["s-979f2cb02f75", 658, 686], ["s-10252a209389", 687, 763], ["s-9dbdf0fd9ba5", 764, 782], ["s-acc702a020b6", 783, 804], ["s-179565ce2b88", 805, 848], ["s-9b89096e3342", 850, 853], ["s-802e2141e24f", 855, 888], ["s-410cc7f24c5a", 890, 949], ["s-5e25a30d2532", 950, 975], ["s-615877e7809d", 976, 1020], ["s-a8bd783b7684", 1021, 1082], ["s-3729a3b03c16", 1084, 1131], ["s-5dae277e355a", 1132, 1205], ["s-65471cd69b26", 1207, 1264], ["s-40540c41525f", 1265, 1297], ["s-ed7df8ee3953", 1299, 1354], ["s-c619356121ef", 1356, 1363], ["s-9884a7d4b18a", 1364, 1396], ["s-02a656c88774", 1398, 1420], ["s-e7cfa34618cb", 1422, 1452], ["s-ab32d7f0902b", 1453, 1512], ["s-56739fb22987", 1513, 1571], ["s-e216d0587dcf", 1573, 1634], ["s-3d912d539e69", 1636, 1639], ["s-0aed144bf988", 1640, 1704], ["s-87d998fd1fbb", 1706, 1752], ["s-fa62c16ceee9", 1754, 1780], ["s-9c2de0f73136", 1782, 1849], ["s-422fa2d9f56f", 1850, 1878], ["s-cf50516c0913", 1880, 1964], ["s-b6003c1240be", 1965, 2031], ["s-8c5b8f1212b6", 2032, 2067], ["s-69203efd26bd", 2069, 2134], ["s-a6ffacf079e4", 2135, 2169], ["s-73150ac437f1", 2171, 2204], ["s-d76481f0c024", 2206, 2248], ["s-4101f2654737", 2249, 2279], ["s-d73cdce9accc", 2280, 2303], ["s-35c7920fbf3a", 2304, 2358], ["s-ed03aea3fcc6", 2359, 2440], ["s-a14cc2c34d5e", 2442, 2462], ["s-c1da0aabba44", 2463, 2516], ["s-edbc3e658f05", 2517, 2556], ["s-9562d378fef2", 2557, 2611], ["s-8ba4bf39a857", 2613, 2647], ["s-7d03739fc122", 2648, 2703], ["s-077f63be9a49", 2704, 2746], ["s-0547e0dea3fd", 2748, 2785], ["s-63f01ec6dded", 2786, 2838], ["s-5744b38f6297", 2839, 2891], ["s-513204139b2e", 2892, 2951], ["s-b859d4eea479", 2953, 2996], ["s-ec28b00222a0", 2997, 3048]]
 ---
 
 I.
 
 Hvorfor bjørnen har kort hale
 
-Bjørnen møtte en gang reven. Reven kom luskende med en bunt fisk han hadde stjålet.
+En gang møtte bjørnen reven. Reven kom luskende med en bunt med fisk som han hadde stjålet.
 
-«Hvor har du fått den fra?» spurte bjørnen.
+«Hvor har du fått dem fra?» spurte bjørnen.
 
 «Jeg har vært ute og fisket med snøre, herr bjørn!» svarte reven.
 
 Da fikk bjørnen også lyst til å lære å fiske. Han ba reven fortelle hvordan han skulle gjøre det.
 
-«Det er enkelt for deg», svarte reven, «og du lærer det fort. Du skal bare gå ut på isen, hogge et hull og stikke halen nedi. Så må du holde den der lenge, lenge. Ikke bry deg om at det svir litt. Det betyr at fisken biter. Jo lenger du holder halen der, desto flere fisk får du. Plutselig skal du rykke den opp!»
+«Det er enkelt for deg», svarte reven, «og du lærer det fort. Du skal bare gå ut på isen, hogge et hull og stikke halen ned i. Så må du holde den der lenge, lenge. Ikke bry deg om at det svir litt. Det betyr at fisken biter. Jo lenger du holder halen der, desto flere fisker får du. Til slutt napper du den fort opp!»
 
-Bjørnen gjorde som reven sa. Han holdt halen lenge, lenge nedi hullet til den var godt fastfrosset. Så rykket han til. Halen brakk tvert av. Nå går bjørnen med kort hale den dag i dag.
+Bjørnen gjorde som reven sa. Han holdt halen lenge, lenge ned i hullet til den var skikkelig fastfrosset. Så nappet han til. Halen brakk tvert av. Siden den dagen har bjørnen hatt kort hale.
 
 II.
 
@@ -38,40 +38,40 @@ Reven lurer bjørnen for julematen
 
 Bjørnen og reven hadde en gang kjøpt et smørkvarter sammen. De skulle ha det til jul. Derfor gjemte de det under en tykk granbusk. Så gikk de et stykke bort og la seg til å sove i en solbakke.
 
-Etter en stund reiste reven seg og ropte: «Ja!» Så løp han rett til smørkvarteret og spiste en god tredel av det.
+Etter en stund reiste reven seg og ropte: «Ja!» Så løp han rett til smørkvarteret og spiste godt og vel en tredel av det.
 
-Da reven kom tilbake, spurte bjørnen hvor han hadde vært. Han var så feit rundt snuten.
+Da reven kom tilbake, spurte bjørnen hvor han hadde vært. Reven var helt fet rundt snuten.
 
-«Tror du ikke jeg ble bedt på barselbesøk?» sa reven.
+«Tror du ikke at jeg ble bedt i barselbesøk?» sa reven.
 
-«Jaså! Hva het barnet?» spurte bjørnen.
+«Jasså! Hva het barnet?» spurte bjørnen.
 
 «Begynt på!» sa reven.
 
-Så la de seg til å sove igjen. Etter en liten stund spratt reven opp og ropte «Ja!» igjen. Han løp bort til smørkvarteret og spiste enda en god slump.
+Så la de seg til å sove igjen. Etter en liten stund spratt reven opp og ropte «Ja!» igjen. Han løp bort til smørkvarteret og spiste nok en god slant.
 
 Da han kom tilbake, spurte bjørnen igjen hvor han hadde vært.
 
-«Å! Tror du ikke jeg ble bedt på barselbesøk igjen?» svarte reven.
+«Å! Tror du ikke at jeg ble bedt i barselbesøk igjen?» svarte reven.
 
 «Hva het barnet denne gangen?» spurte bjørnen.
 
 «Halvspist», svarte reven.
 
-Bjørnen syntes det var et rart navn. Men han undret seg ikke lenge. Han gjespet og sovnet igjen.
+Bjørnen syntes det var et rart navn, men han undret seg ikke lenge. Han gjespet og sovnet igjen.
 
-Knapt hadde han ligget en liten stund da det gikk akkurat som de to første gangene. Reven spratt opp igjen, ropte «Ja!» og løp bort til smørkvarteret. Denne gangen spiste han resten.
+Han hadde knapt ligget en liten stund før det gikk akkurat som de to første gangene. Reven spratt opp igjen, ropte «Ja!» og løp bort til smørkvarteret. Denne gangen spiste han opp resten.
 
-Da han kom tilbake, hadde han igjen vært på barselbesøk. Bjørnen ville vite hva barnet het.
+Da han kom tilbake, sa han at han igjen hadde vært i barselbesøk. Bjørnen ville vite hva barnet het.
 
 «Slikket i bunnen!» svarte reven.
 
-Så la de seg til å sove igjen og lå lenge. Men så skulle de se til smøret. Smørkvarteret var tomt. Bjørnen skyldte på reven, og reven skyldte på bjørnen. Den ene sa at den andre hadde vært ved smørkvarteret mens han selv lå og sov.
+Så la de seg til å sove igjen og lå lenge. Men så skulle de hente smøret. Smørkvarteret var tomt. Bjørnen skyldte på reven, og reven skyldte på bjørnen. Hver av dem sa at den andre hadde vært ved smørkvarteret mens han selv lå og sov.
 
-«Ja, ja», sa Mikkel. «Vi skal snart finne ut hvem av oss som stjal smøret. Nå legger vi oss der borte i solbakken. Den som er feitest bak når vi våkner, har stjålet det.»
+«Ja, ja», sa Mikkel. «Vi skal snart finne ut hvem av oss som stjal smøret. Nå legger vi oss der borte i solbakken. Den som er fetest bak når vi våkner, har stjålet det.»
 
 Bjørnen gikk gjerne med på prøven. Han visste jo at han ikke engang hadde smakt på smøret. Derfor la han seg trygt til å sove i sola.
 
-Mikkel lusket bort til smørkvarteret. Han tok et lite smørkorn som satt igjen i en sprekk. Så listet han seg tilbake og smurte bjørnen bak. Etterpå la han seg til å sove som om ingenting hadde hendt.
+Mikkel lusket bort til smørkvarteret. Han tok et lite smørkorn som satt igjen i en sprekk. Så listet han seg tilbake og smurte bjørnen i baken. Etterpå la han seg til å sove som om ingenting hadde hendt.
 
 Da begge våknet, hadde sola smeltet smøret. Dermed ble bjørnen den som hadde spist det likevel.

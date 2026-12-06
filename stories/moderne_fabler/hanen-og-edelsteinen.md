@@ -1,7 +1,7 @@
 ---
 slug: "hanen-og-edelsteinen"
 title: "Hanen og edelsteinen"
-cefr_level: "A2"
+cefr_level: "A1"
 group: "moderne_fabler"
 is_ready: true
 language: "nb"
@@ -9,10 +9,12 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "8c33c0e6c2c1f197266c52215dcd1e21f19d8f2ce9ee3393a5b5f2938fa3c7b6"
-audio_url: "https://media.umebocchi.my.id/audio/stories/hanen-og-edelsteinen/2c690083ff3485f9915b3596e1ce7683.mp3"
-sentence_timings: [["s-f68e103e21d1", 470, 4584], ["s-ae804c3c5069", 4624, 6727], ["s-bc7cb86f2f9a", 6767, 12752], ["s-9373f7e3babb", 12772, 15235], ["s-083ae998aae4", 15255, 17177], ["s-26af63141853", 17197, 20480]]
-sentence_spans: [["s-f68e103e21d1", 0, 52], ["s-ae804c3c5069", 53, 75], ["s-bc7cb86f2f9a", 76, 167], ["s-9373f7e3babb", 168, 213], ["s-083ae998aae4", 214, 245], ["s-26af63141853", 246, 308]]
+content_sha256: "f644a2330e186a330862e143c410205cd297a400e00138c9562f97ad6f8dbe7d"
+audio_url: "https://media.umebocchi.my.id/audio/stories/hanen-og-edelsteinen/8079f286ce53784e6d6dde732e3946ba.mp3"
+sentence_timings: [["s-a110b67d463a", 361, 2285], ["s-8533f1a4aaac", 2315, 5934], ["s-74d6f87124c8", 5954, 8440], ["s-36543f962255", 9711, 11563], ["s-6e85d0bdcd02", 11583, 15669], ["s-20338672d0ca", 15709, 17652], ["s-8fbb49912f2e", 17672, 19114], ["s-4c152a1023b0", 19154, 21297], ["s-f4e176108ab3", 21357, 23720]]
+sentence_spans: [["s-a110b67d463a", 0, 24], ["s-8533f1a4aaac", 25, 73], ["s-74d6f87124c8", 74, 111], ["s-36543f962255", 113, 131], ["s-6e85d0bdcd02", 132, 195], ["s-20338672d0ca", 196, 227], ["s-8fbb49912f2e", 228, 253], ["s-4c152a1023b0", 254, 290], ["s-f4e176108ab3", 291, 336]]
 ---
 
-En hane lette etter mat til seg selv og hønene sine. Han fant en edelstein. Så sa han: «Hvis eieren din hadde funnet deg i stedet for meg, ville han ha løftet deg opp. Han ville ha lagt deg tilbake på plassen din. Men jeg har ingen nytte av deg. Jeg vil heller ha ett byggkorn enn alle edelstenene i verden».
+En hane lette etter mat. Han ville finne mat til seg selv og hønene sine. Plutselig fant han en fin, dyr stein.
+
+Han så på steinen. Han sa: «Eieren din ville ha blitt veldig glad for å finne deg. Han ville ha tatt deg med hjem. Men jeg trenger deg ikke. Jeg vil heller ha litt korn å spise. Det er bedre enn alle dyre steiner i verden.»

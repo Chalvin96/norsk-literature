@@ -9,16 +9,16 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "26ec0f5ec5b37719c1e7b47cc195b1d2787cfa4f48f48e3e5bcf0827c6ef1009"
-audio_url: "https://media.umebocchi.my.id/audio/stories/froskene-ber-om-en-konge/852c1bac525ca467d08f850b3d1393e3.mp3"
-sentence_timings: [["s-6e9615466b03", 491, 4646], ["s-1262569c25e6", 4666, 8712], ["s-87205c376446", 8932, 11655], ["s-10d79c555d64", 11696, 15040], ["s-b30d2ab07a0c", 15690, 18063], ["s-e289f6004b3c", 18113, 20025], ["s-ee76bd15c57f", 20066, 22028], ["s-0e05dbdac9d2", 22098, 23770], ["s-aa9758199775", 23810, 25012], ["s-f13ca7477720", 25052, 27094], ["s-e25f5b5708ac", 27114, 31380], ["s-5f628034e982", 33011, 36807], ["s-69e71cb514e4", 36827, 39351], ["s-a46035591009", 39371, 43457], ["s-667d02788661", 43497, 45400], ["s-05063d22f836", 46401, 49385], ["s-e73964320b28", 49405, 53050], ["s-718181993fe6", 53250, 56074], ["s-e74a5ccda0b7", 56094, 60520]]
-sentence_spans: [["s-6e9615466b03", 0, 57], ["s-1262569c25e6", 58, 107], ["s-87205c376446", 108, 141], ["s-10d79c555d64", 142, 193], ["s-b30d2ab07a0c", 195, 230], ["s-e289f6004b3c", 231, 256], ["s-ee76bd15c57f", 257, 285], ["s-0e05dbdac9d2", 286, 309], ["s-aa9758199775", 310, 326], ["s-f13ca7477720", 327, 365], ["s-e25f5b5708ac", 366, 444], ["s-5f628034e982", 446, 509], ["s-69e71cb514e4", 510, 545], ["s-a46035591009", 546, 621], ["s-667d02788661", 622, 658], ["s-05063d22f836", 660, 696], ["s-e73964320b28", 697, 747], ["s-718181993fe6", 748, 799], ["s-e74a5ccda0b7", 800, 875]]
+content_sha256: "5ad531e5509ec7e3b6c2f1a8baf948ebf1d40443f22af13d8e93a2f89015512f"
+audio_url: "https://media.umebocchi.my.id/audio/stories/froskene-ber-om-en-konge/0f0ad6acced8ef3229ca000a2f287320.mp3"
+sentence_timings: [["s-252fbe190e70", 541, 5087], ["s-b8e05619ef74", 5107, 8532], ["s-72372f89a9c1", 8752, 11336], ["s-10d79c555d64", 11376, 14440], ["s-b30d2ab07a0c", 15491, 17863], ["s-e289f6004b3c", 17893, 19845], ["s-ee76bd15c57f", 19865, 21707], ["s-0e05dbdac9d2", 21797, 23970], ["s-ba1e2561cef3", 24010, 27914], ["s-44d0a8e06d5d", 27934, 29716], ["s-f7b55e4745c8", 29856, 33040], ["s-5f628034e982", 33961, 37647], ["s-69e71cb514e4", 37667, 39710], ["s-374845dbc357", 39730, 43597], ["s-667d02788661", 43617, 45680], ["s-f7609aa577a9", 46981, 50085], ["s-e73964320b28", 50125, 54350], ["s-718181993fe6", 54570, 58254], ["s-29c429770bec", 58284, 62920]]
+sentence_spans: [["s-252fbe190e70", 0, 61], ["s-b8e05619ef74", 62, 106], ["s-72372f89a9c1", 107, 144], ["s-10d79c555d64", 145, 196], ["s-b30d2ab07a0c", 198, 233], ["s-e289f6004b3c", 234, 259], ["s-ee76bd15c57f", 260, 288], ["s-0e05dbdac9d2", 289, 312], ["s-ba1e2561cef3", 313, 368], ["s-44d0a8e06d5d", 369, 393], ["s-f7b55e4745c8", 394, 450], ["s-5f628034e982", 452, 515], ["s-69e71cb514e4", 516, 551], ["s-374845dbc357", 552, 606], ["s-667d02788661", 607, 643], ["s-f7609aa577a9", 645, 682], ["s-e73964320b28", 683, 733], ["s-718181993fe6", 734, 785], ["s-29c429770bec", 786, 866]]
 ---
 
-Froskene var lei seg fordi de ikke hadde noen fast leder. De sendte sendebud til Jupiter og ba om en konge. Jupiter så at froskene var enkle. Derfor kastet han en stor trestamme ned i innsjøen.
+Froskene var misfornøyde fordi de ikke hadde noen fast leder. De sendte bud til Jupiter og ba om en konge. Jupiter syntes froskene var tåpelige. Derfor kastet han en stor trestamme ned i innsjøen.
 
-Froskene ble redde da stammen falt. Den laget et stort plask. De gjemte seg nede i dammen. Stammen lå helt stille. Froskene så det. Så svømte de opp til vannflaten igjen. De sluttet å være redde, klatret opp på stammen og satte seg der uten respekt.
+Froskene ble redde da stammen falt. Den laget et stort plask. De gjemte seg nede i dammen. Stammen lå helt stille. Da froskene så det, svømte de opp til overflaten igjen. De sluttet å være redde. De klatret opp på stammen og satte seg der uten respekt.
 
-Etter en stund syntes de at Jupiter hadde behandlet dem dårlig. Den nye kongen gjorde jo ingenting. De sendte en ny gruppe til Jupiter og ba ham sette en annen konge over dem. Da ga han dem en ål til å styre dem.
+Etter en stund syntes de at Jupiter hadde behandlet dem dårlig. Den nye kongen gjorde jo ingenting. De sendte nye bud til Jupiter og ba om en annen konge. Da ga han dem en ål til å styre dem.
 
-Froskene så at ålen var mild og god. Da ba de Jupiter for tredje gang om enda en konge. Jupiter ble lei av alle klagene og sendte en hegre. Hegra spiste frosker hver dag, til ingen var igjen til å kvekke i innsjøen.
+Froskene syntes ålen var mild og god. Da ba de Jupiter for tredje gang om enda en konge. Jupiter ble lei av alle klagene og sendte en hegre. Hegren spiste froskene én etter én, til ingen var igjen til å kvekke i innsjøen.

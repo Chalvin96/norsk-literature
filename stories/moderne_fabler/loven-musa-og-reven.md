@@ -1,7 +1,7 @@
 ---
 slug: "loven-musa-og-reven"
 title: "Løven, musa og reven"
-cefr_level: "A2"
+cefr_level: "A1"
 group: "moderne_fabler"
 is_ready: true
 language: "nb"
@@ -9,18 +9,18 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "115a888c0510179966f280be29cffe234ac172bc61f9b4ebf258daee9cf81eed"
-audio_url: "https://media.umebocchi.my.id/audio/stories/loven-musa-og-reven/6572d7a668d3e42f6c0e9009aad4c5b5.mp3"
-sentence_timings: [["s-804121e13634", 482, 4320], ["s-0d3bf78892b1", 5291, 9309], ["s-33f9e68aed96", 9349, 12334], ["s-1e0fd32a04d8", 12375, 15160], ["s-8860c8f52170", 16192, 19294], ["s-dfa602933a9e", 19314, 20960], ["s-8c2bb659c16b", 21981, 24510], ["s-289db86acc09", 24540, 27200], ["s-91758a49a4a7", 28485, 31000]]
-sentence_spans: [["s-804121e13634", 0, 64], ["s-0d3bf78892b1", 66, 117], ["s-33f9e68aed96", 118, 160], ["s-1e0fd32a04d8", 161, 208], ["s-8860c8f52170", 210, 256], ["s-dfa602933a9e", 257, 280], ["s-8c2bb659c16b", 282, 327], ["s-289db86acc09", 328, 385], ["s-91758a49a4a7", 387, 428]]
+content_sha256: "328519bdd4301c48d4c15bfc468b5a6c2a428e990dd4dc29b388a3e7ec79e19b"
+audio_url: "https://media.umebocchi.my.id/audio/stories/loven-musa-og-reven/8f77edd6ccab497a131938a53e7a8e0e.mp3"
+sentence_timings: [["s-26d5a2336a9b", 592, 3291], ["s-e249ca8dc184", 3331, 6000], ["s-8e93b084a69e", 6861, 9708], ["s-2c8f62a940aa", 9728, 12154], ["s-7ed9f5632bcf", 12194, 14600], ["s-45c36b3e8166", 15531, 18974], ["s-1418bf39c842", 18994, 20520], ["s-f4bc3122286d", 21682, 24330], ["s-8aa3f6152e7e", 24360, 27640], ["s-79cc574b1351", 28894, 31760]]
+sentence_spans: [["s-26d5a2336a9b", 0, 26], ["s-e249ca8dc184", 27, 67], ["s-8e93b084a69e", 69, 111], ["s-2c8f62a940aa", 112, 144], ["s-7ed9f5632bcf", 145, 188], ["s-45c36b3e8166", 190, 237], ["s-1418bf39c842", 238, 267], ["s-f4bc3122286d", 269, 307], ["s-8aa3f6152e7e", 308, 363], ["s-79cc574b1351", 365, 414]]
 ---
 
-En løve var sliten av varmen en sommerdag og sovnet i hiet sitt.
+Det var en varm sommerdag. En løve var trøtt og sovnet i hiet sitt.
 
-En mus løp over manken og ørene hans og vekket ham. Løven reiste seg og ristet på seg i sinne. Så lette han i hvert hjørne av hiet etter musa.
+En liten mus løp over hodet og ørene hans. Løven våknet og ble veldig sint. Han hoppet opp og lette overalt etter musa.
 
-En rev så ham og sa: «For en flott løve du er! Er du redd for en mus?»
+En rev så dette og sa: «For en stor løve du er! Er du redd for en liten mus?»
 
-«Det er ikke musa jeg er redd for», sa løven. «Jeg er sint fordi den er frekk og behandler meg dårlig».
+«Jeg er ikke redd for musa», sa løven. «Jeg er sint fordi hun er frekk og ikke viser respekt.»
 
-Små friheter kan være store fornærmelser.
+Små ting kan noen ganger gjøre folk veldig sinte.

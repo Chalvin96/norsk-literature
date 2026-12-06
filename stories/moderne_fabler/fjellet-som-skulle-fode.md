@@ -1,7 +1,7 @@
 ---
 slug: "fjellet-som-skulle-fode"
 title: "Fjellet som skulle føde"
-cefr_level: "A2"
+cefr_level: "A1"
 group: "moderne_fabler"
 is_ready: true
 language: "nb"
@@ -9,12 +9,12 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "9d57899ffaf9d1e12b8691a2f93d4e3edab032ed79ca7cc11d8f8817db8087fd"
-audio_url: "https://media.umebocchi.my.id/audio/stories/fjellet-som-skulle-fode/ab6e888c09b09acf30d5f702434aee09.mp3"
-sentence_timings: [["s-1bbbc48e6260", 651, 3364], ["s-ae366fa98540", 3384, 6347], ["s-4b412dcd0d93", 6397, 10552], ["s-e18f97ee120e", 10592, 15779], ["s-c0e690ee239c", 18245, 20120]]
-sentence_spans: [["s-1bbbc48e6260", 0, 34], ["s-ae366fa98540", 35, 74], ["s-4b412dcd0d93", 75, 131], ["s-e18f97ee120e", 132, 191], ["s-c0e690ee239c", 193, 228]]
+content_sha256: "6afd449168fc65cb7e334ba3cf4640bc836b2eb78d670a1cce2d4e738958b556"
+audio_url: "https://media.umebocchi.my.id/audio/stories/fjellet-som-skulle-fode/3225f07039107cc64e83d902c83fb655.mp3"
+sentence_timings: [["s-01dee635c6c7", 481, 3745], ["s-30c668f19a8f", 3785, 6289], ["s-3cd05cd40efd", 6309, 9213], ["s-0d5fa1d3ffd3", 9253, 11817], ["s-db4fe07d92cf", 11847, 13960], ["s-fd6abc0afcc0", 15355, 17920]]
+sentence_spans: [["s-01dee635c6c7", 0, 40], ["s-30c668f19a8f", 41, 70], ["s-3cd05cd40efd", 71, 105], ["s-0d5fa1d3ffd3", 106, 141], ["s-db4fe07d92cf", 142, 177], ["s-fd6abc0afcc0", 179, 218]]
 ---
 
-Et fjell ble en gang svært urolig. Høye stønn og mye bråk kom fra fjellet. Folk strømmet til fra alle kanter for å undersøke saken. Mens de ventet spent på en fryktelig ulykke, kom en mus ut.
+En dag ble et stort fjell veldig urolig. Det kom mye bråk fra fjellet. Folk kom fra alle kanter for å se. De ventet på noe stort og skummelt. Til slutt kom bare en liten mus ut.
 
-Lag ikke så mye styr for ingenting.
+Ikke lag så mye bråk for en liten ting.

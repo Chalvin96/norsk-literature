@@ -1,7 +1,7 @@
 ---
 slug: "kraka-og-krukken"
 title: "Kråka og krukken"
-cefr_level: "A2"
+cefr_level: "A1"
 group: "moderne_fabler"
 is_ready: true
 language: "nb"
@@ -9,14 +9,14 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "ba8d8913650456abf3a62255266aba86196dfd7a6b001e7edba19011011aca79"
-audio_url: "https://media.umebocchi.my.id/audio/stories/kraka-og-krukken/a9df62ab24c7f23bd3764d43408dfbce.mp3"
-sentence_timings: [["s-197962c90173", 951, 4725], ["s-009b4917f4ee", 4765, 8729], ["s-7618f499fc56", 8789, 15556], ["s-86e506fc2e15", 15576, 19880], ["s-8c9e604c4708", 21431, 25568], ["s-229725ef6e64", 25598, 29254], ["s-00a3e060f25b", 29294, 33160], ["s-d89b99206bf0", 33953, 35520]]
-sentence_spans: [["s-197962c90173", 0, 61], ["s-009b4917f4ee", 62, 111], ["s-7618f499fc56", 112, 218], ["s-86e506fc2e15", 219, 291], ["s-8c9e604c4708", 293, 352], ["s-229725ef6e64", 353, 405], ["s-00a3e060f25b", 406, 467], ["s-d89b99206bf0", 469, 494]]
+content_sha256: "9c66e796583c9148dd34f87abd2f7d7bcf6a973eac3897be7d9fecf6a9a13aa8"
+audio_url: "https://media.umebocchi.my.id/audio/stories/kraka-og-krukken/01cddd225afc4f17f90f791abd7c2ce7.mp3"
+sentence_timings: [["s-c100808fccd2", 310, 3825], ["s-036049dbfe38", 3845, 7189], ["s-0b5f9b768d4f", 7219, 9211], ["s-ee48e59d2ed3", 9231, 11935], ["s-64beea500a81", 11975, 14057], ["s-f7baede6a655", 14077, 16440], ["s-834bac405292", 17801, 20466], ["s-fd9ed5e79d8f", 20486, 22809], ["s-e3ef61dfe33f", 22849, 25634], ["s-2b481d2f4128", 25674, 27477], ["s-c8ed6f8cb742", 27687, 29360], ["s-0fddc889a76c", 30403, 33200]]
+sentence_spans: [["s-c100808fccd2", 0, 38], ["s-036049dbfe38", 39, 80], ["s-0b5f9b768d4f", 81, 107], ["s-ee48e59d2ed3", 108, 146], ["s-64beea500a81", 147, 185], ["s-f7baede6a655", 186, 222], ["s-834bac405292", 224, 256], ["s-fd9ed5e79d8f", 257, 288], ["s-e3ef61dfe33f", 289, 330], ["s-2b481d2f4128", 331, 360], ["s-c8ed6f8cb742", 361, 400], ["s-0fddc889a76c", 402, 447]]
 ---
 
-En kråke holdt på å dø av tørst da den fikk øye på en krukke. Den håpet å finne vann og fløy glad bort til den. Da kråka kom fram, oppdaget den til sin sorg at krukken inneholdt så lite vann at den umulig kunne nå det. Den prøvde alt den kunne finne på for å nå vannet, men ingenting nyttet.
+En varm dag var ei kråke veldig tørst. Hun fant en krukke og håpet å finne vann. Hun fløy bort til krukken. Men det var veldig lite vann i bunnen. Kråka klarte ikke å nå ned til vannet. Hun prøvde alt, men ingenting hjalp.
 
-Til slutt samlet kråka så mange steiner som den kunne bære. Med nebbet slapp den dem ned i krukken, én etter én. Slik steg vannet til kråka kunne nå det, og den reddet livet.
+Til slutt fikk kråka en god idé. Hun fant små steiner på bakken. Hun slapp dem ned i krukken, én etter én. Snart steg vannet til toppen. Nå kunne kråka drikke så mye hun ville.
 
-Nød er oppfinnelsens mor.
+Den som virkelig vil, finner ofte en løsning.

@@ -1,7 +1,7 @@
 ---
 slug: "lovinna"
 title: "Løvinna"
-cefr_level: "A2"
+cefr_level: "A1"
 group: "moderne_fabler"
 is_ready: true
 language: "nb"
@@ -9,18 +9,18 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "74e22484a3a4d81a3f5af3e77661ce5423db275f44426d0086efd9501f72d0f2"
-audio_url: "https://media.umebocchi.my.id/audio/stories/lovinna/a80ef0cbdcce1a5eb4c0c072779711cc.mp3"
-sentence_timings: [["s-ed944f328a25", 811, 5048], ["s-339a8c07c28e", 5108, 8614], ["s-64f80e81f8aa", 8654, 12040], ["s-89849a48b023", 13593, 16694], ["s-e88237d6e126", 16724, 18520], ["s-f298a227020c", 19572, 21611], ["s-0801e502eb9c", 21631, 23760], ["s-9660b82010a7", 24731, 28352], ["s-59bd72a3a4b0", 28382, 31120], ["s-713c3dfa51c1", 32465, 34960]]
-sentence_spans: [["s-ed944f328a25", 0, 45], ["s-339a8c07c28e", 46, 95], ["s-64f80e81f8aa", 96, 154], ["s-89849a48b023", 156, 192], ["s-e88237d6e126", 193, 221], ["s-f298a227020c", 223, 242], ["s-0801e502eb9c", 243, 280], ["s-9660b82010a7", 282, 330], ["s-59bd72a3a4b0", 331, 370], ["s-713c3dfa51c1", 372, 417]]
+content_sha256: "3f9da15446c2f140b45252d8690795b5a6b10341f998bcf74c9a75daf05f44d1"
+audio_url: "https://media.umebocchi.my.id/audio/stories/lovinna/d01b50645daaa3c5ebf3ea9f01723b76.mp3"
+sentence_timings: [["s-6118689965b5", 732, 3708], ["s-f32e960ec747", 3728, 6133], ["s-cea2ed41682a", 6193, 9079], ["s-c692abcf1884", 10160, 13440], ["s-76372dabb783", 14382, 16812], ["s-1658a0eccffc", 16832, 18760], ["s-d442457f8cf8", 19751, 23754], ["s-064ba0a66187", 23774, 25840], ["s-e4ecccec2392", 26682, 28920]]
+sentence_spans: [["s-6118689965b5", 0, 34], ["s-f32e960ec747", 35, 67], ["s-cea2ed41682a", 68, 120], ["s-c692abcf1884", 122, 181], ["s-76372dabb783", 183, 208], ["s-1658a0eccffc", 209, 244], ["s-d442457f8cf8", 246, 287], ["s-064ba0a66187", 288, 324], ["s-e4ecccec2392", 326, 371]]
 ---
 
-Det oppsto en krangel blant dyrene på marken. De diskuterte hvilket dyr som fortjente mest ros. De ville vite hvilket dyr som fikk flest unger i ett kull.
+Dyrene på marka begynte å krangle. De snakket om hvem som var best. Alle ville vite hvem som fikk flest barn på én gang.
 
-Dyrene løp bråkete bort til løvinna. De ba henne avgjøre striden.
+De løp bort til løvinna og ba henne si hvem som hadde rett.
 
-«Og du», spurte de. «Hvor mange sønner får du om gangen?»
+«Hva med deg?» spurte de. «Hvor mange barn får du om gangen?»
 
-Løvinna lo av dem og sa: «Tenk, jeg har bare én. Men den ene er en ekte, renraset løve».
+Løvinna lo og sa: «Jeg får bare ett barn. Men det ene barnet er en ekte løve.»
 
-Verdien ligger i kvaliteten, ikke i antallet.
+Det er kvalitet som teller, ikke bare antall.

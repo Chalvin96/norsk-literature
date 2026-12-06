@@ -1,7 +1,7 @@
 ---
 slug: "saltkjopmannen-og-eselet"
 title: "Saltkjøpmannen og eselet"
-cefr_level: "A2"
+cefr_level: "A1"
 group: "moderne_fabler"
 is_ready: true
 language: "nb"
@@ -9,20 +9,20 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "6d7e43f3c83f567c923618fd27555ff9a68ebe55a285b9a1d596dafeab0f3b1a"
-audio_url: "https://media.umebocchi.my.id/audio/stories/saltkjopmannen-og-eselet/b51742dd5baa4683000ca741d6719f7e.mp3"
-sentence_timings: [["s-244d6ec82a17", 322, 4080], ["s-96a0716d524c", 5371, 7846], ["s-90fda0c87e0f", 7886, 10492], ["s-b8edf0a6e7df", 10522, 14760], ["s-c6355edaff9b", 15561, 20080], ["s-57bbe2e90cf3", 21331, 25669], ["s-91e116a1b404", 25699, 28674], ["s-eb8b5cca4f86", 28724, 31960], ["s-24203901d10a", 33212, 37414], ["s-bccd099fafdc", 37454, 39640], ["s-25b33f0a6ec0", 40651, 45128], ["s-94274ddae58d", 45168, 48593], ["s-5be5136eecb9", 48643, 52580]]
-sentence_spans: [["s-244d6ec82a17", 0, 60], ["s-96a0716d524c", 62, 100], ["s-90fda0c87e0f", 101, 138], ["s-b8edf0a6e7df", 139, 219], ["s-c6355edaff9b", 221, 299], ["s-57bbe2e90cf3", 301, 367], ["s-91e116a1b404", 368, 413], ["s-eb8b5cca4f86", 414, 472], ["s-24203901d10a", 474, 544], ["s-bccd099fafdc", 545, 586], ["s-25b33f0a6ec0", 588, 660], ["s-94274ddae58d", 661, 711], ["s-5be5136eecb9", 712, 786]]
+content_sha256: "eafe58fff46a4d26bf156911eb31cbca7c198e86ca4742f939b6f32ecd39dab9"
+audio_url: "https://media.umebocchi.my.id/audio/stories/saltkjopmannen-og-eselet/c9cd80c656bcc3c1ee26fa7ef738e6c9.mp3"
+sentence_timings: [["s-a2c08923094d", 432, 3054], ["s-375516d27b35", 3074, 4400], ["s-e0594f0b3811", 5781, 9267], ["s-e19bc6faf0c2", 9307, 12071], ["s-3d59e48b5b49", 12121, 15597], ["s-73a3448cb7fb", 15637, 17720], ["s-76eb3d3d9409", 18460, 20680], ["s-2b9ac9cab77f", 21912, 24690], ["s-429972a73d0c", 24730, 26615], ["s-67c3425a0f78", 26645, 28240], ["s-02dc5a381684", 29543, 31672], ["s-0491946901ab", 31692, 33480], ["s-25176a007a15", 34511, 37886], ["s-b7ce604a0c87", 37906, 40650], ["s-0e190436fa05", 40690, 43354], ["s-a44949759c2b", 43374, 44837], ["s-b3422027e44d", 44857, 46920]]
+sentence_spans: [["s-a2c08923094d", 0, 39], ["s-375516d27b35", 40, 62], ["s-e0594f0b3811", 64, 101], ["s-e19bc6faf0c2", 102, 131], ["s-3d59e48b5b49", 132, 174], ["s-73a3448cb7fb", 175, 212], ["s-76eb3d3d9409", 214, 253], ["s-2b9ac9cab77f", 255, 297], ["s-429972a73d0c", 298, 320], ["s-67c3425a0f78", 321, 347], ["s-02dc5a381684", 349, 372], ["s-0491946901ab", 373, 405], ["s-25176a007a15", 407, 463], ["s-b7ce604a0c87", 464, 502], ["s-0e190436fa05", 503, 535], ["s-a44949759c2b", 536, 556], ["s-b3422027e44d", 557, 599]]
 ---
 
-En handelsmann førte eselet sitt til sjøen for å kjøpe salt.
+En mann gikk med eselet sitt til sjøen. Han skulle kjøpe salt.
 
-På veien hjem måtte de krysse en bekk. Eselet tråkket feil og falt i vannet. Da det reiste seg, var lasset mye lettere, for vannet løste opp saltet i sekken.
+På veien hjem måtte de krysse ei elv. Eselet gled og falt i vannet. Da det reiste seg, var sekken mye lettere. Vannet hadde tatt bort mye av saltet.
 
-Kjøpmannen gikk tilbake og fylte kurvene på eselets rygg med mer salt enn før.
+Mannen gikk tilbake og kjøpte mer salt.
 
-Da de kom til bekken igjen, la eselet seg med vilje på samme sted. Det reiste seg med mye mindre vekt på ryggen. Det skrek triumferende, som om det fikk det som det ville.
+Ved elva la eselet seg i vannet med vilje. Sekken ble lett igjen. Eselet var veldig fornøyd.
 
-Kjøpmannen skjønte trikset og førte eselet til kysten for tredje gang. Der kjøpte han svamper i stedet for salt.
+Mannen skjønte trikset. Han gikk tilbake en tredje gang.
 
-Da eselet spilte dumt igjen, la det seg med vilje da det kom til bekken. Men svampene sugde til seg vann og ble mye tyngre. Trikset slo tilbake på eselet, som nå bar dobbelt så tungt lass på ryggen.
+Denne gangen kjøpte han lette svamper i stedet for salt. Ved elva la eselet seg i vannet igjen. Men svampene sugde opp mye vann. De ble veldig tunge. Nå var sekken dobbelt så tung å bære hjem.

@@ -9,14 +9,14 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "81da450395ed58bbbcbf81206a602d9dc8f9e0a68f935e1c7d046fb6bfdb7467"
-audio_url: "https://media.umebocchi.my.id/audio/stories/den-syke-glenten/aeafc90e277d9e02d913df47434d88f2.mp3"
-sentence_timings: [["s-cb0d226637f5", 511, 3967], ["s-da31c1fed3fc", 4007, 7092], ["s-289167796693", 7112, 9817], ["s-a7e25ea171be", 9857, 11760], ["s-74c79c5ddab3", 12730, 16305], ["s-e1eda4183183", 16325, 20430], ["s-506258f4d113", 20470, 23593], ["s-a453ee2b5323", 23633, 26457], ["s-0537f8bd533b", 26497, 29280], ["s-af9976d650f7", 30452, 33231], ["s-e3ab7569dd01", 33271, 35720]]
-sentence_spans: [["s-cb0d226637f5", 0, 42], ["s-da31c1fed3fc", 43, 71], ["s-289167796693", 72, 108], ["s-a7e25ea171be", 109, 139], ["s-74c79c5ddab3", 141, 169], ["s-e1eda4183183", 170, 212], ["s-506258f4d113", 213, 255], ["s-a453ee2b5323", 256, 295], ["s-0537f8bd533b", 296, 340], ["s-af9976d650f7", 342, 387], ["s-e3ab7569dd01", 388, 434]]
+content_sha256: "ca9ad13d52d789eabb0b0332e0317873c2c0180f48d4b90098c464771518fad7"
+audio_url: "https://media.umebocchi.my.id/audio/stories/den-syke-glenten/1f477517de74c6914f6f3f72a98fa179.mp3"
+sentence_timings: [["s-cb0d226637f5", 491, 3165], ["s-da31c1fed3fc", 3195, 7551], ["s-cd0edb112c63", 7601, 11397], ["s-a7e25ea171be", 11427, 13160], ["s-74c79c5ddab3", 14421, 17506], ["s-e1eda4183183", 17716, 19669], ["s-ed9104ee44f4", 19689, 22233], ["s-3942651b75a9", 22273, 24236], ["s-0537f8bd533b", 24276, 27200], ["s-af9976d650f7", 28181, 30871], ["s-cce99861c5f3", 30911, 33200]]
+sentence_spans: [["s-cb0d226637f5", 0, 42], ["s-da31c1fed3fc", 43, 71], ["s-cd0edb112c63", 72, 113], ["s-a7e25ea171be", 114, 144], ["s-74c79c5ddab3", 146, 174], ["s-e1eda4183183", 175, 217], ["s-ed9104ee44f4", 218, 258], ["s-3942651b75a9", 259, 292], ["s-0537f8bd533b", 293, 337], ["s-af9976d650f7", 339, 384], ["s-cce99861c5f3", 385, 431]]
 ---
 
-En glente var så syk at han holdt på å dø. Han sa til mora si: «Å, mor! Sørg ikke, men be straks til gudene. Be om at jeg får leve lenger.»
+En glente var så syk at han holdt på å dø. Han sa til mora si: «Å, mor! Ikke vær trist, men be straks til gudene. Be om at jeg får leve lenger.»
 
-Mora svarte: «Å, sønnen min! Hvilken gud tror du vil synes synd på deg? Du har jo fornærmet hver eneste en av dem. Du har stjålet fra selve altrene deres. Du tok en del av gavene folk ofret til dem.»
+Mora svarte: «Å, sønnen min! Hvilken gud tror du vil synes synd på deg? Du har jo krenket hver eneste en av dem. Du har stjålet fra altrene deres. Du tok en del av gavene folk ofret til dem.»
 
-Vi må skaffe oss venner mens vi har det godt. Da kan de hjelpe oss når vi får det vanskelig.
+Vi må skaffe oss venner mens vi har det godt. Da kan de hjelpe oss når vi har det vanskelig.
