@@ -9,16 +9,16 @@ source_url: "https://www.gutenberg.org/ebooks/21"
 license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
-content_sha256: "b4d4ea25e28a4198e4f8bd20b551284e3b9e214d2ecd2d3cfe75994a0916f749"
+content_sha256: "048e48ef6c72036ce069dfc582dae6bd5b8b7a2632eaf372fe5b6ae47f34f7f6"
 audio_url: "https://media.umebocchi.my.id/audio/stories/jegeren-og-fiskeren/8ecd19571603eeb249f46e876948ed27.mp3"
 sentence_timings: [["s-37d84ac9843a", 380, 3885], ["s-a5195245ed5b", 3925, 7249], ["s-76afa47e37c8", 7289, 10493], ["s-95d817d22bcc", 10533, 12856], ["s-8f9151036dc7", 12886, 16140], ["s-29f598b3a515", 17841, 21909], ["s-af48c948d7cd", 21949, 25355], ["s-969cd7b94f2b", 25415, 28240], ["s-c0fc8f6cd957", 29261, 35172], ["s-d146b294b440", 35212, 36715], ["s-741053a3ec89", 36755, 39480], ["s-aae9b10b3d68", 40432, 42477]]
 sentence_spans: [["s-37d84ac9843a", 0, 52], ["s-a5195245ed5b", 53, 86], ["s-76afa47e37c8", 87, 134], ["s-95d817d22bcc", 135, 166], ["s-8f9151036dc7", 167, 231], ["s-29f598b3a515", 233, 277], ["s-af48c948d7cd", 278, 329], ["s-969cd7b94f2b", 330, 378], ["s-c0fc8f6cd957", 380, 472], ["s-d146b294b440", 473, 493], ["s-741053a3ec89", 494, 543], ["s-aae9b10b3d68", 545, 573]]
 ---
 
-En jeger gikk hjem fra skogen med hundene sine. På veien møtte han en fisker. Fiskeren bar en kurv full av fersk fisk. Jegeren hadde veldig lyst på fisken. Fiskeren hadde like stor lyst på maten i veska til jegeren.
+En jeger gikk hjem fra skogen med hundene sine. På veien møtte han en fisker. Fiskeren bar en kurv full av fersk fisk. Jegeren hadde veldig lyst på fisken. Fiskeren hadde lyst på maten i sekken hans.
 
-De ble enige om å bytte. Begge var veldig glade for handelen. Derfor gjorde de det samme byttet hver dag.
+De ble enige om å bytte. Begge var veldig glade for handelen. Derfor byttet de mat hver dag.
 
 Til slutt sa en nabo til dem: «Hvis dere bytter hver dag, blir dere snart lei. Da kommer begge til å ville ha sin egen mat igjen.»
 
-Gode ting smaker best når de ikke skjer hele tiden.
+Gode ting smaker best når man ikke får dem hele tiden.
