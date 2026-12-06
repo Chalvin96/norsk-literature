@@ -10,9 +10,9 @@ license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
 content_sha256: "2f3f190ebcbc3d319b2822b437202d46d10d84f8fb16ab9a2f3796d4259ff8ad"
-audio_url: "https://media.umebocchi.my.id/audio/stories/de-to-reisende-og-oksa/372c3a19a73efb194ad6a7f003075deb.mp3"
-sentence_timings: [["s-e5a177e0c220", 110, 2187], ["s-7cbbb8061625", 2217, 6160], ["s-98de136c9df2", 7413, 9831], ["s-6d551bcbbd3c", 9861, 12400], ["s-f49abf5c9c8c", 13692, 16971], ["s-714b0ddad1fb", 17011, 20080], ["s-e05ff6769491", 20730, 23144], ["s-73097fed6d4e", 23204, 25208], ["s-0a547bbb5e49", 25258, 27051], ["s-f6ad052263e0", 27091, 29114], ["s-41aff3b6587c", 29154, 32640], ["s-7133cead1cde", 33451, 36200]]
-sentence_spans: [["s-e5a177e0c220", 0, 33], ["s-7cbbb8061625", 34, 98], ["s-98de136c9df2", 100, 134], ["s-6d551bcbbd3c", 135, 179], ["s-f49abf5c9c8c", 181, 231], ["s-714b0ddad1fb", 232, 272], ["s-e05ff6769491", 274, 298], ["s-73097fed6d4e", 299, 339], ["s-0a547bbb5e49", 340, 368], ["s-f6ad052263e0", 369, 406], ["s-41aff3b6587c", 407, 452], ["s-7133cead1cde", 454, 504]]
+audio_url: "https://media.umebocchi.my.id/audio/stories/de-to-reisende-og-oksa/05bdf8949d307f7667bc5434e657e9c7.mp3"
+sentence_timings: [["s-fe3905ccaedc", 411, 2606], ["s-e0733a4cb1c5", 2656, 5111], ["s-0e132735f05a", 5331, 7897], ["s-820bfa204f2a", 7937, 9400], ["s-548c16eb04b3", 10743, 12790], ["s-95bc2f700a64", 12940, 13914], ["s-5563881953cd", 13954, 15720], ["s-d5aaff28070d", 16811, 20811], ["s-a451adf675b7", 20851, 24240], ["s-e05ff6769491", 24890, 26926], ["s-9948dd6f53c2", 26956, 29493], ["s-d25e83babcdb", 29513, 32080], ["s-28cc7509114c", 33324, 36440]]
+sentence_spans: [["s-fe3905ccaedc", 0, 30], ["s-e0733a4cb1c5", 31, 60], ["s-0e132735f05a", 61, 88], ["s-820bfa204f2a", 89, 112], ["s-548c16eb04b3", 114, 144], ["s-95bc2f700a64", 145, 160], ["s-5563881953cd", 161, 196], ["s-d5aaff28070d", 198, 254], ["s-a451adf675b7", 255, 315], ["s-e05ff6769491", 317, 341], ["s-9948dd6f53c2", 342, 371], ["s-d25e83babcdb", 372, 413], ["s-28cc7509114c", 415, 469]]
 ---
 
 To menn gikk sammen på en tur. Den ene fant ei øks på veien. Han tok den opp og sa: «Se! Jeg har funnet ei øks.»

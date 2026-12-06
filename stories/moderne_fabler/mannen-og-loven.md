@@ -10,9 +10,9 @@ license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
 content_sha256: "5d80fdc5852b327f83603a7720b417bc033cac3dbb6a060ba6cd57aabf4e75f4"
-audio_url: "https://media.umebocchi.my.id/audio/stories/mannen-og-loven/2755f82bee4e72fc0050f54df0c7c8dc.mp3"
-sentence_timings: [["s-a60f1c81cace", 621, 3787], ["s-cd8790fe613a", 3827, 8055], ["s-7a7d4c57aaa5", 8075, 10440], ["s-e93859992079", 11831, 15826], ["s-17dd7c36b195", 15876, 19030], ["s-99e9b415be47", 19070, 22034], ["s-16f884367e42", 22054, 24437], ["s-4c856557a540", 24477, 26960], ["s-2069babe0e17", 27761, 32030], ["s-007835546dea", 32050, 36320], ["s-c33d9c48a30f", 37121, 40600]]
-sentence_spans: [["s-a60f1c81cace", 0, 48], ["s-cd8790fe613a", 49, 107], ["s-7a7d4c57aaa5", 108, 154], ["s-e93859992079", 156, 209], ["s-17dd7c36b195", 210, 254], ["s-99e9b415be47", 255, 294], ["s-16f884367e42", 295, 321], ["s-4c856557a540", 322, 363], ["s-2069babe0e17", 365, 421], ["s-007835546dea", 422, 496], ["s-c33d9c48a30f", 498, 554]]
+audio_url: "https://media.umebocchi.my.id/audio/stories/mannen-og-loven/7c4445e0f85cc4afce39aa628a35ac1e.mp3"
+sentence_timings: [["s-f5cb1400ff85", 902, 4368], ["s-cd8790fe613a", 4388, 8675], ["s-7a7d4c57aaa5", 8695, 11280], ["s-8060af4c39a4", 12311, 15345], ["s-17dd7c36b195", 15365, 18309], ["s-99e9b415be47", 18350, 21494], ["s-16f884367e42", 21514, 23197], ["s-4c856557a540", 23217, 25480], ["s-2069babe0e17", 26281, 30550], ["s-007835546dea", 30570, 34840], ["s-c33d9c48a30f", 35641, 39120]]
+sentence_spans: [["s-f5cb1400ff85", 0, 46], ["s-cd8790fe613a", 47, 105], ["s-7a7d4c57aaa5", 106, 152], ["s-8060af4c39a4", 154, 203], ["s-17dd7c36b195", 204, 248], ["s-99e9b415be47", 249, 288], ["s-16f884367e42", 289, 315], ["s-4c856557a540", 316, 357], ["s-2069babe0e17", 359, 415], ["s-007835546dea", 416, 490], ["s-c33d9c48a30f", 492, 548]]
 ---
 
 En mann og en løve gikk sammen gjennom skogen. Snart begynte de å skryte av hvor sterke og flinke de var. Hver av dem sa at han var bedre enn den andre.

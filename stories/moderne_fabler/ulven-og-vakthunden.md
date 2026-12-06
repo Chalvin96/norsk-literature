@@ -10,9 +10,9 @@ license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
 content_sha256: "a65eaab10869b6f0ffb606a853b28dbc621824b88fbdcc6a9e9892d3f6e73f84"
-audio_url: "https://media.umebocchi.my.id/audio/stories/ulven-og-vakthunden/83fcc7aaaf6792e55cd69f03a6139a6a.mp3"
-sentence_timings: [["s-9dce6c89eb42", 692, 2948], ["s-c3393777624d", 2968, 5977], ["s-9f38f08da7ab", 6017, 6739], ["s-85c114cb77e0", 8171, 10586], ["s-3fe3d99abb58", 10606, 13933], ["s-69ee066e6472", 13953, 17080], ["s-d9dbdd67c8d8", 17880, 19378], ["s-c82d0efc6e13", 20792, 25072], ["s-38a99428c78f", 25262, 28200]]
-sentence_spans: [["s-9dce6c89eb42", 0, 37], ["s-c3393777624d", 38, 83], ["s-9f38f08da7ab", 84, 97], ["s-85c114cb77e0", 99, 124], ["s-3fe3d99abb58", 125, 179], ["s-69ee066e6472", 180, 209], ["s-d9dbdd67c8d8", 211, 239], ["s-c82d0efc6e13", 241, 295], ["s-38a99428c78f", 296, 350]]
+audio_url: "https://media.umebocchi.my.id/audio/stories/ulven-og-vakthunden/3756a0870b15bb393ab58a34803d1227.mp3"
+sentence_timings: [["s-4c79962fe9fc", 772, 3750], ["s-6d57eabdc27c", 3790, 6397], ["s-9f38f08da7ab", 6437, 7400], ["s-ac82ca628e28", 8241, 10110], ["s-7cd3eaff410d", 10130, 12440], ["s-0dfe5202103d", 13352, 15480], ["s-ad399a613781", 16391, 18670], ["s-7bf52644d334", 18890, 21199]]
+sentence_spans: [["s-4c79962fe9fc", 0, 32], ["s-6d57eabdc27c", 33, 73], ["s-9f38f08da7ab", 74, 87], ["s-ac82ca628e28", 89, 118], ["s-7cd3eaff410d", 119, 167], ["s-0dfe5202103d", 169, 204], ["s-ad399a613781", 206, 233], ["s-7bf52644d334", 234, 282]]
 ---
 
 En ulv møtte en stor, mett hund. Hunden hadde en tung lenke rundt halsen. Ulven spurte:

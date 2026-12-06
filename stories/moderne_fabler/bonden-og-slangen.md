@@ -10,9 +10,9 @@ license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
 content_sha256: "856f10c77936247a2ca2261750009798477d92f4bb0b709852fc5bbcf4e0a097"
-audio_url: "https://media.umebocchi.my.id/audio/stories/bonden-og-slangen/e8ebb9426f835120fffd9ebe92a81efb.mp3"
-sentence_timings: [["s-0aa4db7cf71e", 501, 4166], ["s-bda1eeaffcaa", 4186, 7892], ["s-a15acb0c0175", 7912, 10095], ["s-e3a4ddacc61c", 10115, 13360], ["s-58cebe75b14a", 14521, 17268], ["s-826bc346771a", 17308, 22400], ["s-3cda5a188058", 23211, 28480], ["s-7df118afa404", 29713, 33800]]
-sentence_spans: [["s-0aa4db7cf71e", 0, 37], ["s-bda1eeaffcaa", 38, 76], ["s-a15acb0c0175", 77, 104], ["s-e3a4ddacc61c", 105, 158], ["s-58cebe75b14a", 160, 197], ["s-826bc346771a", 198, 288], ["s-3cda5a188058", 290, 385], ["s-7df118afa404", 387, 458]]
+audio_url: "https://media.umebocchi.my.id/audio/stories/bonden-og-slangen/230e7147c96d6e2ca8047dba26278c4b.mp3"
+sentence_timings: [["s-0aa4db7cf71e", 791, 3406], ["s-bda1eeaffcaa", 3436, 6512], ["s-e463e19ddbf6", 6542, 8315], ["s-e3a4ddacc61c", 8335, 11080], ["s-d8691dd4434c", 12021, 15006], ["s-5b016f1ed40a", 15046, 20636], ["s-1d885fdc40a5", 20697, 22600], ["s-c32dd11838e6", 23411, 30560], ["s-996a710428bd", 31833, 35560]]
+sentence_spans: [["s-0aa4db7cf71e", 0, 37], ["s-bda1eeaffcaa", 38, 76], ["s-e463e19ddbf6", 77, 100], ["s-e3a4ddacc61c", 101, 154], ["s-d8691dd4434c", 156, 190], ["s-5b016f1ed40a", 191, 266], ["s-1d885fdc40a5", 267, 296], ["s-c32dd11838e6", 298, 394], ["s-996a710428bd", 396, 468]]
 ---
 
 En vinterdag fant en bonde en slange. Den var stiv av kulde og helt frossen. Han syntes synd på den. Han løftet den opp og la den på brystet under klærne.

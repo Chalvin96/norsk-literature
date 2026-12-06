@@ -10,9 +10,9 @@ license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
 content_sha256: "45fbe7c336c27eb5b879ec83f5b3265ac3818ded3d2ffa351e3a49ef6e3b3b1d"
-audio_url: "https://media.umebocchi.my.id/audio/stories/enka-og-sauen/a7319664463bfc97c5e2a2bd271f2d20.mp3"
-sentence_timings: [["s-130ef1622c3c", 340, 3044], ["s-a46bf762de28", 3104, 6989], ["s-e586ee84677e", 7009, 10173], ["s-bf1868b387b6", 10193, 14338], ["s-922abd541056", 14398, 16200], ["s-8a067a5482b6", 17231, 19283], ["s-8092741cc2f9", 19303, 21626], ["s-52e5c8342b48", 21806, 24070], ["s-861d3f5da0ec", 24100, 26132], ["s-8208d31fe2da", 26152, 28215], ["s-f0f0d7412fff", 28255, 29937], ["s-a718a9c336a2", 29957, 32040], ["s-cfdd1a8776bf", 33314, 36320]]
-sentence_spans: [["s-130ef1622c3c", 0, 33], ["s-a46bf762de28", 34, 89], ["s-e586ee84677e", 90, 137], ["s-bf1868b387b6", 138, 199], ["s-922abd541056", 200, 231], ["s-8a067a5482b6", 233, 269], ["s-8092741cc2f9", 270, 313], ["s-52e5c8342b48", 314, 365], ["s-861d3f5da0ec", 366, 399], ["s-8208d31fe2da", 400, 432], ["s-f0f0d7412fff", 433, 462], ["s-a718a9c336a2", 463, 500], ["s-cfdd1a8776bf", 502, 560]]
+audio_url: "https://media.umebocchi.my.id/audio/stories/enka-og-sauen/c8080661c36ac5afb9e0c5de755c79f6.mp3"
+sentence_timings: [["s-130ef1622c3c", 791, 4145], ["s-a46bf762de28", 4165, 8109], ["s-e586ee84677e", 8129, 11553], ["s-1c64e2155828", 11573, 15377], ["s-922abd541056", 15417, 17800], ["s-c7837575fcca", 18891, 20683], ["s-9c6d4269dc4e", 20713, 23486], ["s-6816417626c3", 23516, 26510], ["s-7cebf017fe6f", 26540, 28893], ["s-ccccf065295c", 28943, 30655], ["s-f0f0d7412fff", 30685, 32177], ["s-a718a9c336a2", 32197, 34440], ["s-cfdd1a8776bf", 35714, 38720]]
+sentence_spans: [["s-130ef1622c3c", 0, 33], ["s-a46bf762de28", 34, 89], ["s-e586ee84677e", 90, 137], ["s-1c64e2155828", 138, 201], ["s-922abd541056", 202, 233], ["s-c7837575fcca", 235, 269], ["s-9c6d4269dc4e", 270, 319], ["s-6816417626c3", 320, 369], ["s-7cebf017fe6f", 370, 404], ["s-ccccf065295c", 405, 444], ["s-f0f0d7412fff", 445, 474], ["s-a718a9c336a2", 475, 512], ["s-cfdd1a8776bf", 514, 572]]
 ---
 
 Ei fattig enke hadde bare én sau. Da tida for å klippe sauen kom, ville hun spare penger. Hun ville ha ulla og klippet derfor sauen selv. Men hun brukte saksa så klossete at hun også klippet i kjøttet. Sauen vred seg av smerte og sa:

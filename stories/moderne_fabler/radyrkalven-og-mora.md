@@ -10,9 +10,9 @@ license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
 content_sha256: "54a4c06f6d22e120c31dbe33cc17b017708bb1dc4880ef5de59d0f222edef345"
-audio_url: "https://media.umebocchi.my.id/audio/stories/radyrkalven-og-mora/08fb7732af690cef7663b54dc77015f1.mp3"
-sentence_timings: [["s-fcaeb3529017", 601, 6330], ["s-b275126b23ff", 6370, 10737], ["s-090ad80ba7f6", 10777, 12920], ["s-1988ab25f5a2", 13560, 17807], ["s-8d3621ee7c92", 17857, 19830], ["s-4eca2642514d", 19850, 24037], ["s-a417391e5346", 24067, 25840], ["s-a0d7fd70c511", 26560, 29120]]
-sentence_spans: [["s-fcaeb3529017", 0, 74], ["s-b275126b23ff", 75, 140], ["s-090ad80ba7f6", 141, 184], ["s-1988ab25f5a2", 186, 246], ["s-8d3621ee7c92", 247, 278], ["s-4eca2642514d", 279, 345], ["s-a417391e5346", 346, 381], ["s-a0d7fd70c511", 383, 422]]
+audio_url: "https://media.umebocchi.my.id/audio/stories/radyrkalven-og-mora/18fa2b8745e1ab66f50a7977255bc466.mp3"
+sentence_timings: [["s-ec1a92975aec", 491, 3185], ["s-e2854b3fa5f8", 3205, 6751], ["s-3010546629f2", 6791, 8533], ["s-5748459ae8f6", 8553, 10897], ["s-5847b439e477", 10917, 12800], ["s-f450964f7477", 14161, 18508], ["s-48faa3cc60f8", 18548, 20991], ["s-4f131a0a5d76", 21021, 24917], ["s-ae6446f7a457", 24957, 26840], ["s-5bf63dceb5a0", 27550, 29600]]
+sentence_spans: [["s-ec1a92975aec", 0, 32], ["s-e2854b3fa5f8", 33, 78], ["s-3010546629f2", 79, 102], ["s-5748459ae8f6", 103, 127], ["s-5847b439e477", 128, 167], ["s-f450964f7477", 169, 213], ["s-48faa3cc60f8", 214, 239], ["s-4f131a0a5d76", 240, 293], ["s-ae6446f7a457", 294, 329], ["s-5bf63dceb5a0", 331, 360]]
 ---
 
 En ung kalv snakket med mora si. Han sa: «Du er større og raskere enn en hund. Du er flink til å løpe. Du har sterke horn også. Hvorfor er du så redd for hunder, mor?»

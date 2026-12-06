@@ -10,9 +10,9 @@ license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
 content_sha256: "13ded35b656f96c228ae0bd074c8a9d78e79dd728b757561b50aedd8eabd48de"
-audio_url: "https://media.umebocchi.my.id/audio/stories/astronomen/8b75c24175eed094ed0bb25e1944154f.mp3"
-sentence_timings: [["s-60e1bde46e0e", 361, 4507], ["s-db69051c6d0b", 4677, 7252], ["s-c7958f16571b", 7272, 9656], ["s-78303aca8838", 9676, 12160], ["s-4fd36abd13d2", 13151, 17286], ["s-2fa6d089964f", 17316, 19229], ["s-4cc157b65234", 19269, 23474], ["s-f2e108eea894", 23514, 26278], ["s-63a900db15be", 26318, 27960]]
-sentence_spans: [["s-60e1bde46e0e", 0, 58], ["s-db69051c6d0b", 59, 102], ["s-c7958f16571b", 103, 132], ["s-78303aca8838", 133, 174], ["s-4fd36abd13d2", 176, 241], ["s-2fa6d089964f", 242, 271], ["s-4cc157b65234", 272, 328], ["s-f2e108eea894", 329, 377], ["s-63a900db15be", 378, 411]]
+audio_url: "https://media.umebocchi.my.id/audio/stories/astronomen/ce02ebe9a20ef504b3be73c0a9edc0e4.mp3"
+sentence_timings: [["s-ca99b062eba8", 361, 3405], ["s-c84a9e6f3931", 3575, 5990], ["s-c7958f16571b", 6030, 8474], ["s-bcfa498a1059", 8494, 10337], ["s-e403b03f65f5", 10537, 12440], ["s-1fba396203e3", 13431, 15984], ["s-78f6580d5fff", 16024, 18347], ["s-9318e2bbe476", 18387, 20790], ["s-67c4b5f51fda", 20810, 23794], ["s-481937945e51", 23844, 26517], ["s-1e0e1a0b44a0", 26537, 28920]]
+sentence_spans: [["s-ca99b062eba8", 0, 41], ["s-c84a9e6f3931", 42, 77], ["s-c7958f16571b", 78, 107], ["s-bcfa498a1059", 108, 133], ["s-e403b03f65f5", 134, 172], ["s-1fba396203e3", 174, 204], ["s-78f6580d5fff", 205, 233], ["s-9318e2bbe476", 234, 271], ["s-67c4b5f51fda", 272, 299], ["s-481937945e51", 300, 335], ["s-1e0e1a0b44a0", 336, 388]]
 ---
 
 En mann likte å se på stjernene om natta. En kveld gikk han tur utenfor byen. Han så bare opp mot himmelen. Han så ikke ned på veien. Plutselig falt han ned i et dypt hull.

@@ -10,9 +10,9 @@ license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
 content_sha256: "c1526fdeaf1c77eeb239d621abc1fbeddc198d8382eda47e197bddb07c60ceeb"
-audio_url: "https://media.umebocchi.my.id/audio/stories/fluene-og-honningkrukka/6f74dee1721e125ede81bb9571a199b5.mp3"
-sentence_timings: [["s-d603277d8e09", 331, 4549], ["s-5bcf4f793509", 4589, 7454], ["s-cdfdb2fac815", 7504, 10360], ["s-684501473ee9", 11611, 13827], ["s-fbfbf79da3d8", 13867, 17856], ["s-0842d2981512", 17886, 19560], ["s-5945446ca139", 20772, 24413], ["s-4225f267b984", 24473, 26680], ["s-133ee5077a13", 27935, 30320]]
-sentence_spans: [["s-d603277d8e09", 0, 58], ["s-5bcf4f793509", 59, 100], ["s-cdfdb2fac815", 101, 151], ["s-684501473ee9", 153, 184], ["s-fbfbf79da3d8", 185, 247], ["s-0842d2981512", 248, 275], ["s-5945446ca139", 277, 323], ["s-4225f267b984", 324, 364], ["s-133ee5077a13", 366, 402]]
+audio_url: "https://media.umebocchi.my.id/audio/stories/fluene-og-honningkrukka/f3ca4a94b28c1753bdb6861ae8b0fe8d.mp3"
+sentence_timings: [["s-0d30a4c0ecf4", 641, 3809], ["s-5bcf4f793509", 3829, 6074], ["s-cdfdb2fac815", 6124, 8720], ["s-684501473ee9", 9801, 11807], ["s-41416920bfba", 11857, 15256], ["s-d7067bcba006", 15286, 16840], ["s-5945446ca139", 17871, 21473], ["s-b8e9e7106a4b", 21533, 23720], ["s-133ee5077a13", 24975, 27360]]
+sentence_spans: [["s-0d30a4c0ecf4", 0, 53], ["s-5bcf4f793509", 54, 95], ["s-cdfdb2fac815", 96, 146], ["s-684501473ee9", 148, 179], ["s-41416920bfba", 180, 239], ["s-d7067bcba006", 240, 271], ["s-5945446ca139", 273, 319], ["s-b8e9e7106a4b", 320, 360], ["s-133ee5077a13", 362, 398]]
 ---
 
 Et veltet honningglass lokket til seg en flokk fluer. Glasset sto i rommet til en husholderske. Fluene satte føttene i honningen og spiste grådig.

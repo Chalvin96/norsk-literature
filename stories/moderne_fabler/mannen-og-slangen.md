@@ -10,9 +10,9 @@ license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
 content_sha256: "51fb3952ced09e8055f4decc50380e28e29ba14a4be2c8f4714fdbb342e8a6b8"
-audio_url: "https://media.umebocchi.my.id/audio/stories/mannen-og-slangen/e9baec8b332c5be2cf1e6d8308ebecb7.mp3"
-sentence_timings: [["s-3f20660a9f3c", 802, 4090], ["s-c4b989ba6c4a", 4130, 7037], ["s-6a2bfb14bcde", 7097, 8480], ["s-b19b4ba0a4cc", 9271, 12480], ["s-881fb48b0355", 14032, 18289], ["s-138f91d431cf", 18329, 21455], ["s-bfe4b6cf603f", 21475, 24240], ["s-96b37010473d", 25201, 29592], ["s-536d026e3329", 29612, 33000], ["s-604707a5afbc", 33961, 40630], ["s-e4384672b02e", 40650, 44356], ["s-a418addc8279", 44376, 47360], ["s-aab2171c501e", 48362, 51760]]
-sentence_spans: [["s-3f20660a9f3c", 0, 49], ["s-c4b989ba6c4a", 50, 81], ["s-6a2bfb14bcde", 82, 104], ["s-b19b4ba0a4cc", 106, 165], ["s-881fb48b0355", 167, 218], ["s-138f91d431cf", 219, 257], ["s-bfe4b6cf603f", 258, 305], ["s-96b37010473d", 307, 375], ["s-536d026e3329", 376, 440], ["s-604707a5afbc", 442, 513], ["s-e4384672b02e", 514, 568], ["s-a418addc8279", 569, 624], ["s-aab2171c501e", 626, 685]]
+audio_url: "https://media.umebocchi.my.id/audio/stories/mannen-og-slangen/00273ba92160420e76b28e206326a147.mp3"
+sentence_timings: [["s-3f20660a9f3c", 802, 4090], ["s-c4b989ba6c4a", 4130, 7037], ["s-6a2bfb14bcde", 7097, 8480], ["s-16909aaa9643", 9512, 13280], ["s-881fb48b0355", 14221, 17127], ["s-138f91d431cf", 17147, 20394], ["s-500ae857070c", 20424, 22920], ["s-96b37010473d", 23881, 28272], ["s-536d026e3329", 28292, 31680], ["s-604707a5afbc", 32641, 39310], ["s-e4384672b02e", 39330, 43036], ["s-a418addc8279", 43056, 46040], ["s-aab2171c501e", 47042, 50440]]
+sentence_spans: [["s-3f20660a9f3c", 0, 49], ["s-c4b989ba6c4a", 50, 81], ["s-6a2bfb14bcde", 82, 104], ["s-16909aaa9643", 106, 165], ["s-881fb48b0355", 167, 218], ["s-138f91d431cf", 219, 257], ["s-500ae857070c", 258, 300], ["s-96b37010473d", 302, 370], ["s-536d026e3329", 371, 435], ["s-604707a5afbc", 437, 508], ["s-e4384672b02e", 509, 563], ["s-a418addc8279", 564, 619], ["s-aab2171c501e", 621, 680]]
 ---
 
 En slange gravde et hull ved trappa til en hytte. Slangen bet mannens lille sønn. Gutten døde av bittet.
