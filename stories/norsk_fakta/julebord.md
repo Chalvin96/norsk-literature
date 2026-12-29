@@ -10,7 +10,7 @@ license_url: "https://creativecommons.org/licenses/by-sa/4.0/deed.no"
 authors: "Wikipedia contributors; see linked revision history"
 source_revision: "25423784"
 content_sha256: "9d3c182278a022ca5eda902cbf9533bfaf5ac02a1d81074f33a6e44cce508c65"
-audio_url: "https://media.umebocchi.my.id/audio/stories/julebord/a0320eccbbdb8dce6fb97f6d07319420.mp3"
+audio_url: "https://media.umebocchi.com/audio/stories/julebord/a0320eccbbdb8dce6fb97f6d07319420.mp3"
 sentence_timings: [["s-f573ac92f0af", 330, 14609], ["s-43b92df40ebb", 14669, 26196], ["s-b74643e7abc5", 26356, 32560], ["s-5b56ebd576fc", 33580, 41567], ["s-3b8860ab7762", 41587, 48152], ["s-fd7a941c028a", 48192, 58280], ["s-3622d0988594", 59267, 59775], ["s-0b617cb9a865", 61302, 69080], ["s-4abdf4075f83", 71174, 77879], ["s-324127bfb2b8", 79436, 81118], ["s-2d67fa1c1347", 82040, 82453], ["s-0827f8e6f2fe", 83520, 89329], ["s-2485b576ff7f", 89369, 95397], ["s-7b809c0661e9", 95457, 97400], ["s-92138993ccac", 98123, 98411], ["s-3695106103bc", 99800, 111654], ["s-ce692c52d844", 111704, 117120], ["s-9ea9d261333e", 117760, 118516], ["s-1e6f6fb1b6fe", 119551, 127360]]
 sentence_spans: [["s-f573ac92f0af", 0, 230], ["s-43b92df40ebb", 231, 407], ["s-b74643e7abc5", 408, 506], ["s-5b56ebd576fc", 508, 614], ["s-3b8860ab7762", 615, 718], ["s-fd7a941c028a", 719, 893], ["s-3622d0988594", 895, 903], ["s-0b617cb9a865", 905, 1050], ["s-4abdf4075f83", 1052, 1191], ["s-324127bfb2b8", 1193, 1216], ["s-2d67fa1c1347", 1218, 1225], ["s-0827f8e6f2fe", 1227, 1310], ["s-2485b576ff7f", 1311, 1397], ["s-7b809c0661e9", 1398, 1429], ["s-92138993ccac", 1431, 1436], ["s-3695106103bc", 1438, 1598], ["s-ce692c52d844", 1599, 1676], ["s-9ea9d261333e", 1678, 1696], ["s-1e6f6fb1b6fe", 1698, 1833]]
 ---

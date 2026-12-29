@@ -10,7 +10,7 @@ license: "Public domain in USA; other jurisdictions require review"
 license_url: "https://www.gutenberg.org/policy/permission"
 authors: "Aesop"
 content_sha256: "bd2c28f8f19d91ebd77d36e33e5ec00e18d28d2341bdeefcb26f86a96b7071be"
-audio_url: "https://media.umebocchi.my.id/audio/stories/katten-og-fuglene/8354add2a37825f1f868c6ece3f215d3.mp3"
+audio_url: "https://media.umebocchi.com/audio/stories/katten-og-fuglene/8354add2a37825f1f868c6ece3f215d3.mp3"
 sentence_timings: [["s-a6d21310b65c", 491, 4748], ["s-99fe94d621f3", 4768, 9677], ["s-c57e097cdea5", 9717, 11560], ["s-4ebc2802b0f9", 12852, 16430], ["s-9a3b5c0517ed", 16450, 20720], ["s-42fcc9a6fec2", 22022, 25149], ["s-99a4bb7e4c23", 25189, 29600]]
 sentence_spans: [["s-a6d21310b65c", 0, 60], ["s-99fe94d621f3", 61, 142], ["s-c57e097cdea5", 143, 176], ["s-4ebc2802b0f9", 178, 235], ["s-9a3b5c0517ed", 236, 306], ["s-42fcc9a6fec2", 308, 340], ["s-99a4bb7e4c23", 341, 423]]
 ---
